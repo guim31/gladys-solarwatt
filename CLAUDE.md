@@ -31,16 +31,22 @@ pushing.
 ## Architecture
 
 ```
-index.js                          SDK wiring only: handlers registered before connect()
-src/devices/index.js              registry of the device blueprints + dispatch helpers
-src/devices/<type>.js             one device type per file (buildDevice, onPoll, onSetValue...)
-src/scenes.js                     scene action handlers (manifest `scene_actions`)
-src/widgets.js                    dashboard widget handlers (manifest `widgets`)
+index.js                          SDK wiring only (src/app.js registers every handler)
+src/app.js                        every SDK handler, the refresh timer, reachability, the action
+src/solarwatt/client.js           HTTP client: EnergyManager pro path, Manager flex session
+src/solarwatt/parse.js            Kiwigrid device list and flex energy overview → one shape
+src/solarwatt/service.js          generation detection, identity, inventory (merged, in /data), snapshot
+src/devices/                      installation and battery: features and states
+src/dayEnergy.js                  production of the day from the lifetime counter (pro)
+src/triggers.js                   scene triggers (battery full / empty)
+src/widgets.js                    the "Solarwatt" widget (manifest `widgets`)
 src/config.js                     DEFAULT_CONFIG (mirrors the manifest defaults) + normalization
-src/weather.js                    example driver (Open-Meteo)
+src/i18n.js                       every user-visible text (en, fr, de, es)
+src/store.js, src/issues.js       /data persistence, repeated failures logged once
 gladys-assistant-integration.json manifest: name, config_schema, actions, image...
-docs/en.md, docs/fr.md            user documentation, re-hosted by Gladys (mandatory)
-test/                             node --test, against the SDK's fake Gladys (integration-sdk/testing)
+docs/{en,fr,de,es}.md             user documentation, re-hosted by Gladys (same sections)
+test/                             node --test, against the SDK's fake Gladys and a fake Manager
+test/fixtures/solarwatt/          real answers (pro: Mas2112 dumps; flex: thokaro tests)
 .github/scripts/release.mjs       release helpers (manifest bump, changelog), tested in test/
 ```
 
@@ -78,8 +84,9 @@ test/                             node --test, against the SDK's fake Gladys (in
   `type: "provider"`: 5.1.0). `test/manifest.test.js` ties the manifest to the
   code (defaults, action, scene and widget handlers): change both sides
   together.
-- **User-facing text** is bilingual (English and French): action messages,
-  manifest texts, and `docs/en.md` / `docs/fr.md`, kept in sync.
+- **User-facing text** exists in English, French, German ("du") and Spanish
+  ("usted"): action messages, manifest texts, feature names, widget texts and
+  `docs/{en,fr,de,es}.md`, kept in sync (`test/i18n.test.js`).
 - **Style.** Prettier formats, ESLint catches mistakes. Comments explain why,
   in English. Tests never touch the network.
 
@@ -259,3 +266,33 @@ long, et sur un « Sie »/« Ihr… » de politesse en allemand. Le store exige 
 - Docs `en`, `fr`, `de`, `es` avec les mêmes sections.
 - Chauffe, ouverture, sécurité : ne rien rendre pilotable « comme un thermostat » ou par un assistant
   vocal quand une erreur serait dangereuse (leçon d'OctoPrint).
+
+## Solarwatt (propre à cette intégration)
+
+Deux générations de Manager, deux API locales, détectées à la première lecture et gardées dans
+l'inventaire (`kind`) :
+
+- **EnergyManager pro** (et premiers « Manager ») : `GET /rest/kiwigrid/wizard/devices`, sans
+  authentification, 200 à 400 Ko de JSON (`result.items[]`, chacun avec `deviceModel[].deviceClass`
+  et `tagValues.<Tag>.value`). Le site est l'item de classe `com.kiwigrid.devices.location.Location`
+  (PowerProduced, PowerConsumed, PowerIn = soutirage, PowerOut = injection, Work* en **Wh**). Les
+  batteries sont les items de classe `com.kiwigrid.devices.batteryconverter.BatteryConverter`
+  (MyReserve, Varta…) : StateOfCharge, PowerACIn = charge, PowerACOut = décharge. **`ModeConverter`
+  ment** : une MyReserve affiche « CHARGING » en déchargeant (fixture pro_three_batteries, la
+  Location confirme par PowerReleased). `StateOfHealth` peut valoir `"-"`. Les MyReserveInverter
+  (PV) et MyReservePowermeter ne sont pas des batteries.
+- **Manager flex / rail** (kiwiOS edge) : le chemin pro répond 404. `POST /auth/login` (formulaire
+  `username=installer&password=…&url=/&submit=Login`) pose un cookie de session ; un mot de passe
+  refusé renvoie la page de connexion **sans cookie** (pas forcément un 401). Ensuite
+  `GET /rest/hems-configurator/energy-overview` : `production`, `householdConsumption`, **`feedIn` =
+  injection** (vers le réseau), **`feedOut` = soutirage**, `storagePowerIn/Out`, `batterySoc` (absent
+  sans batterie, alors que `storagePower*` sont là à 0). Session expirée : la page de connexion en
+  HTML avec un 200. Numéro de série public : `GET /rest/hems-configurator/public/gateway/info`
+  (`serialNumber`, parfois null). Pas de compteurs d'énergie en local (`/rest/items` a disparu en
+  firmware 10.26). Source : thokaro/solarwatt-manager-homeassistant.
+- Identité (racine des external ids) : GUID de la Location (pro), numéro de série (flex), sinon
+  l'adresse, figée à la première découverte. Batterie flex : `<série>-battery`.
+- Mot de passe : jamais dans un message d'erreur, un journal ni `/data` (tests). Après un refus,
+  pas de nouvel essai avant 5 minutes (sauf nouvelle configuration).
+- Développée **sans matériel** : les fixtures pro sont de vrais dumps (Mas2112, MIT) anonymisés et
+  réduits (`IdOwner`, IP, réglages retirés) ; les réponses flex viennent des tests de thokaro.

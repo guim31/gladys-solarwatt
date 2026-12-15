@@ -1,0 +1,762 @@
+{
+  "result": {
+    "items": [
+      {
+        "guid": "urn:app:profile:ERC05-000099999",
+        "deviceModel": [
+          {
+            "deviceClass": "com.kiwigrid.lib.device.Device"
+          },
+          {
+            "deviceClass": "com.kiwigrid.application.schedule.ProfileApp"
+          }
+        ],
+        "tagValues": {
+          "IdManufacturer": {
+            "tagName": "IdManufacturer",
+            "guid": "urn:app:profile:ERC05-000099999",
+            "value": null
+          },
+          "IdModelCode": {
+            "tagName": "IdModelCode",
+            "guid": "urn:app:profile:ERC05-000099999",
+            "value": null
+          },
+          "IdName": {
+            "tagName": "IdName",
+            "guid": "urn:app:profile:ERC05-000099999",
+            "value": "Profile App"
+          },
+          "StateDevice": {
+            "tagName": "StateDevice",
+            "guid": "urn:app:profile:ERC05-000099999",
+            "value": "OK"
+          }
+        }
+      },
+      {
+        "guid": "urn:app:schedule:ERC05-000099999",
+        "deviceModel": [
+          {
+            "deviceClass": "com.kiwigrid.lib.device.Device"
+          },
+          {
+            "deviceClass": "com.kiwigrid.application.schedule.ScheduleApp"
+          }
+        ],
+        "tagValues": {
+          "IdManufacturer": {
+            "tagName": "IdManufacturer",
+            "guid": "urn:app:schedule:ERC05-000099999",
+            "value": null
+          },
+          "IdModelCode": {
+            "tagName": "IdModelCode",
+            "guid": "urn:app:schedule:ERC05-000099999",
+            "value": null
+          },
+          "IdName": {
+            "tagName": "IdName",
+            "guid": "urn:app:schedule:ERC05-000099999",
+            "value": "Schedule App"
+          },
+          "StateDevice": {
+            "tagName": "StateDevice",
+            "guid": "urn:app:schedule:ERC05-000099999",
+            "value": "OK"
+          }
+        }
+      },
+      {
+        "guid": "urn:forecast:ERC05-000099999",
+        "deviceModel": [
+          {
+            "deviceClass": "com.kiwigrid.lib.device.Device"
+          },
+          {
+            "deviceClass": "com.solarwatt.devices.forecast.Forecast"
+          }
+        ],
+        "tagValues": {
+          "IdManufacturer": {
+            "tagName": "IdManufacturer",
+            "guid": "urn:forecast:ERC05-000099999",
+            "value": null
+          },
+          "IdModelCode": {
+            "tagName": "IdModelCode",
+            "guid": "urn:forecast:ERC05-000099999",
+            "value": null
+          },
+          "IdName": {
+            "tagName": "IdName",
+            "guid": "urn:forecast:ERC05-000099999",
+            "value": "Forecast"
+          },
+          "StateDevice": {
+            "tagName": "StateDevice",
+            "guid": "urn:forecast:ERC05-000099999",
+            "value": "OK"
+          }
+        }
+      },
+      {
+        "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000001",
+        "deviceModel": [
+          {
+            "deviceClass": "com.kiwigrid.lib.device.Device"
+          },
+          {
+            "deviceClass": "com.kiwigrid.devices.powermeter.PowerMeter"
+          },
+          {
+            "deviceClass": "com.kiwigrid.devices.solarwatt.MyReservePowermeter"
+          }
+        ],
+        "tagValues": {
+          "IdManufacturer": {
+            "tagName": "IdManufacturer",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000001",
+            "value": "SOLARWATT"
+          },
+          "IdModelCode": {
+            "tagName": "IdModelCode",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000001",
+            "value": null
+          },
+          "IdName": {
+            "tagName": "IdName",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000001",
+            "value": "MyReserve ACS"
+          },
+          "StateDevice": {
+            "tagName": "StateDevice",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000001",
+            "value": "OK"
+          }
+        }
+      },
+      {
+        "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000002",
+        "deviceModel": [
+          {
+            "deviceClass": "com.kiwigrid.lib.device.Device"
+          },
+          {
+            "deviceClass": "com.kiwigrid.devices.pvplant.PVPlant"
+          }
+        ],
+        "tagValues": {
+          "IdManufacturer": {
+            "tagName": "IdManufacturer",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000002",
+            "value": "Kiwigrid"
+          },
+          "IdModelCode": {
+            "tagName": "IdModelCode",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000002",
+            "value": null
+          },
+          "IdName": {
+            "tagName": "IdName",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000002",
+            "value": "PV-Anlage"
+          },
+          "PowerACOut": {
+            "tagName": "PowerACOut",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000002",
+            "value": 213
+          },
+          "StateDevice": {
+            "tagName": "StateDevice",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000002",
+            "value": "OK"
+          }
+        }
+      },
+      {
+        "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000003",
+        "deviceModel": [
+          {
+            "deviceClass": "com.kiwigrid.lib.device.Device"
+          },
+          {
+            "deviceClass": "com.kiwigrid.devices.location.Location"
+          }
+        ],
+        "tagValues": {
+          "CountPersons": {
+            "tagName": "CountPersons",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000003",
+            "value": null
+          },
+          "DatePowerConsumptionForecastStart": {
+            "tagName": "DatePowerConsumptionForecastStart",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000003",
+            "value": 1639818960802
+          },
+          "DatePowerProductionForecastStart": {
+            "tagName": "DatePowerProductionForecastStart",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000003",
+            "value": 1639818900707
+          },
+          "IdDriver": {
+            "tagName": "IdDriver",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000003",
+            "value": "com.kiwigrid.devices.location/com.kiwigrid.lib.driver.virtual.VirtualDriver"
+          },
+          "IdFingerPrint": {
+            "tagName": "IdFingerPrint",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000003",
+            "value": "aaaaaaaa-bbbb-cccc-dddd-000000000003"
+          },
+          "IdFingerPrintVersion": {
+            "tagName": "IdFingerPrintVersion",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000003",
+            "value": 0
+          },
+          "IdFirmware": {
+            "tagName": "IdFirmware",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000003",
+            "value": null
+          },
+          "IdInterfaceList": {
+            "tagName": "IdInterfaceList",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000003",
+            "value": []
+          },
+          "IdLabelSet": {
+            "tagName": "IdLabelSet",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000003",
+            "value": null
+          },
+          "IdManufacturer": {
+            "tagName": "IdManufacturer",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000003",
+            "value": null
+          },
+          "IdModelCode": {
+            "tagName": "IdModelCode",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000003",
+            "value": null
+          },
+          "IdName": {
+            "tagName": "IdName",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000003",
+            "value": "Standort 1"
+          },
+          "IdSerialNumber": {
+            "tagName": "IdSerialNumber",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000003",
+            "value": null
+          },
+          "PasswordLock": {
+            "tagName": "PasswordLock",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000003",
+            "value": null
+          },
+          "PowerBuffered": {
+            "tagName": "PowerBuffered",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000003",
+            "value": 3
+          },
+          "PowerBufferedFromGrid": {
+            "tagName": "PowerBufferedFromGrid",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000003",
+            "value": 1
+          },
+          "PowerBufferedFromProducers": {
+            "tagName": "PowerBufferedFromProducers",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000003",
+            "value": 2
+          },
+          "PowerConsumed": {
+            "tagName": "PowerConsumed",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000003",
+            "value": 300
+          },
+          "PowerConsumedFromGrid": {
+            "tagName": "PowerConsumedFromGrid",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000003",
+            "value": 85
+          },
+          "PowerConsumedFromProducers": {
+            "tagName": "PowerConsumedFromProducers",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000003",
+            "value": 215
+          },
+          "PowerConsumedFromStorage": {
+            "tagName": "PowerConsumedFromStorage",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000003",
+            "value": 4
+          },
+          "PowerConsumptionForecastNow": {
+            "tagName": "PowerConsumptionForecastNow",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000003",
+            "value": 974.6
+          },
+          "PowerIn": {
+            "tagName": "PowerIn",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000003",
+            "value": 85
+          },
+          "PowerOut": {
+            "tagName": "PowerOut",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000003",
+            "value": 5
+          },
+          "PowerOutFromProducers": {
+            "tagName": "PowerOutFromProducers",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000003",
+            "value": 6
+          },
+          "PowerOutFromStorage": {
+            "tagName": "PowerOutFromStorage",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000003",
+            "value": 7
+          },
+          "PowerProduced": {
+            "tagName": "PowerProduced",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000003",
+            "value": 215
+          },
+          "PowerProductionForecastNow": {
+            "tagName": "PowerProductionForecastNow",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000003",
+            "value": 269.93
+          },
+          "PowerReleased": {
+            "tagName": "PowerReleased",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000003",
+            "value": 0
+          },
+          "PowerSelfConsumed": {
+            "tagName": "PowerSelfConsumed",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000003",
+            "value": 215
+          },
+          "PowerSelfSupplied": {
+            "tagName": "PowerSelfSupplied",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000003",
+            "value": 215
+          },
+          "PriceWorkIn": {
+            "tagName": "PriceWorkIn",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000003",
+            "value": 28
+          },
+          "StateDevice": {
+            "tagName": "StateDevice",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000003",
+            "value": "OK"
+          },
+          "StateErrorList": {
+            "tagName": "StateErrorList",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000003",
+            "value": []
+          },
+          "StateLockedIsSet": {
+            "tagName": "StateLockedIsSet",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000003",
+            "value": true
+          },
+          "StateVisibleIsSet": {
+            "tagName": "StateVisibleIsSet",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000003",
+            "value": true
+          },
+          "TimePowerConsumptionForecastGranularity": {
+            "tagName": "TimePowerConsumptionForecastGranularity",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000003",
+            "value": 900000
+          },
+          "TimePowerProductionForecastGranularity": {
+            "tagName": "TimePowerProductionForecastGranularity",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000003",
+            "value": 900000
+          },
+          "WorkBuffered": {
+            "tagName": "WorkBuffered",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000003",
+            "value": 1.1111111111
+          },
+          "WorkBufferedFromGrid": {
+            "tagName": "WorkBufferedFromGrid",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000003",
+            "value": 2.2222222222
+          },
+          "WorkBufferedFromProducers": {
+            "tagName": "WorkBufferedFromProducers",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000003",
+            "value": 3.3333333333
+          },
+          "WorkConsumed": {
+            "tagName": "WorkConsumed",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000003",
+            "value": 2092768.4277269384
+          },
+          "WorkConsumedFromGrid": {
+            "tagName": "WorkConsumedFromGrid",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000003",
+            "value": 991239.2512747848
+          },
+          "WorkConsumedFromProducers": {
+            "tagName": "WorkConsumedFromProducers",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000003",
+            "value": 1101529.1764520113
+          },
+          "WorkConsumedFromStorage": {
+            "tagName": "WorkConsumedFromStorage",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000003",
+            "value": 4.444444444
+          },
+          "WorkIn": {
+            "tagName": "WorkIn",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000003",
+            "value": 991239.2512747848
+          },
+          "WorkOut": {
+            "tagName": "WorkOut",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000003",
+            "value": 2684420.79755769
+          },
+          "WorkOutFromProducers": {
+            "tagName": "WorkOutFromProducers",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000003",
+            "value": 2681016.453911554
+          },
+          "WorkOutFromStorage": {
+            "tagName": "WorkOutFromStorage",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000003",
+            "value": 5.5555555555
+          },
+          "WorkProduced": {
+            "tagName": "WorkProduced",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000003",
+            "value": 3782545.6303635743
+          },
+          "WorkReleased": {
+            "tagName": "WorkReleased",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000003",
+            "value": 0
+          },
+          "WorkSelfConsumed": {
+            "tagName": "WorkSelfConsumed",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000003",
+            "value": 1101529.1764520113
+          },
+          "WorkSelfSupplied": {
+            "tagName": "WorkSelfSupplied",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000003",
+            "value": 1101529.1764520113
+          }
+        }
+      },
+      {
+        "guid": "urn:simpleswitcher:ERC05-000099999",
+        "deviceModel": [
+          {
+            "deviceClass": "com.kiwigrid.lib.device.Device"
+          },
+          {
+            "deviceClass": "com.kiwigrid.devices.simpleswitcher.SimpleSwitcher"
+          }
+        ],
+        "tagValues": {
+          "IdManufacturer": {
+            "tagName": "IdManufacturer",
+            "guid": "urn:simpleswitcher:ERC05-000099999",
+            "value": null
+          },
+          "IdModelCode": {
+            "tagName": "IdModelCode",
+            "guid": "urn:simpleswitcher:ERC05-000099999",
+            "value": null
+          },
+          "IdName": {
+            "tagName": "IdName",
+            "guid": "urn:simpleswitcher:ERC05-000099999",
+            "value": "SimpleSwitcher"
+          },
+          "StateDevice": {
+            "tagName": "StateDevice",
+            "guid": "urn:simpleswitcher:ERC05-000099999",
+            "value": "OK"
+          }
+        }
+      },
+      {
+        "guid": "urn:solarwatt:sem:ERC05-000099999",
+        "deviceModel": [
+          {
+            "deviceClass": "com.kiwigrid.lib.device.Device"
+          },
+          {
+            "deviceClass": "com.solarwatt.devices.sem.SmartEnergyManagement"
+          }
+        ],
+        "tagValues": {
+          "IdManufacturer": {
+            "tagName": "IdManufacturer",
+            "guid": "urn:solarwatt:sem:ERC05-000099999",
+            "value": null
+          },
+          "IdModelCode": {
+            "tagName": "IdModelCode",
+            "guid": "urn:solarwatt:sem:ERC05-000099999",
+            "value": null
+          },
+          "IdName": {
+            "tagName": "IdName",
+            "guid": "urn:solarwatt:sem:ERC05-000099999",
+            "value": "SEM"
+          },
+          "StateDevice": {
+            "tagName": "StateDevice",
+            "guid": "urn:solarwatt:sem:ERC05-000099999",
+            "value": "OK"
+          }
+        }
+      },
+      {
+        "guid": "urn:kostal:inverter:99999UBO0001N",
+        "deviceModel": [
+          {
+            "deviceClass": "com.kiwigrid.lib.device.Device"
+          },
+          {
+            "deviceClass": "com.kiwigrid.devices.inverter.Inverter"
+          },
+          {
+            "deviceClass": "com.kiwigrid.devices.kostal.plenticore.KostalInverter"
+          }
+        ],
+        "tagValues": {
+          "IdManufacturer": {
+            "tagName": "IdManufacturer",
+            "guid": "urn:kostal:inverter:99999UBO0001N",
+            "value": "KOSTAL"
+          },
+          "IdModelCode": {
+            "tagName": "IdModelCode",
+            "guid": "urn:kostal:inverter:99999UBO0001N",
+            "value": "PLENTICORE plus"
+          },
+          "IdName": {
+            "tagName": "IdName",
+            "guid": "urn:kostal:inverter:99999UBO0001N",
+            "value": "KOSTAL PLENTICORE plus 7.0 Inverter (Nr. 99999UBO0001N)"
+          },
+          "PowerACOut": {
+            "tagName": "PowerACOut",
+            "guid": "urn:kostal:inverter:99999UBO0001N",
+            "value": 213
+          },
+          "StateDevice": {
+            "tagName": "StateDevice",
+            "guid": "urn:kostal:inverter:99999UBO0001N",
+            "value": "OK"
+          }
+        }
+      },
+      {
+        "guid": "ERC05-000099999",
+        "deviceModel": [
+          {
+            "deviceClass": "com.kiwigrid.lib.device.Device"
+          },
+          {
+            "deviceClass": "com.kiwigrid.devices.em.EnergyManager"
+          }
+        ],
+        "tagValues": {
+          "Command": {
+            "tagName": "Command",
+            "guid": "ERC05-000099999",
+            "value": null
+          },
+          "DateCloudLastSeen": {
+            "tagName": "DateCloudLastSeen",
+            "guid": "ERC05-000099999",
+            "value": 1639819099510
+          },
+          "ExchangeDevice": {
+            "tagName": "ExchangeDevice",
+            "guid": "ERC05-000099999",
+            "value": null
+          },
+          "FractionCPULoadAverageLastFifteenMinutes": {
+            "tagName": "FractionCPULoadAverageLastFifteenMinutes",
+            "guid": "ERC05-000099999",
+            "value": 1.29
+          },
+          "FractionCPULoadAverageLastFiveMinutes": {
+            "tagName": "FractionCPULoadAverageLastFiveMinutes",
+            "guid": "ERC05-000099999",
+            "value": 2.25
+          },
+          "FractionCPULoadAverageLastMinute": {
+            "tagName": "FractionCPULoadAverageLastMinute",
+            "guid": "ERC05-000099999",
+            "value": 2.97
+          },
+          "FractionCPULoadKernel": {
+            "tagName": "FractionCPULoadKernel",
+            "guid": "ERC05-000099999",
+            "value": 0.042
+          },
+          "FractionCPULoadTotal": {
+            "tagName": "FractionCPULoadTotal",
+            "guid": "ERC05-000099999",
+            "value": 0.3
+          },
+          "FractionCPULoadUser": {
+            "tagName": "FractionCPULoadUser",
+            "guid": "ERC05-000099999",
+            "value": 0.26
+          },
+          "IdBootLoaderVersion": {
+            "tagName": "IdBootLoaderVersion",
+            "guid": "ERC05-000099999",
+            "value": "g301ff18"
+          },
+          "IdDriver": {
+            "tagName": "IdDriver",
+            "guid": "ERC05-000099999",
+            "value": "com.kiwigrid.core/com.kiwigrid.lib.ddk.driver.StaticDeviceDriver"
+          },
+          "IdDriverList": {
+            "tagName": "IdDriverList",
+            "guid": "ERC05-000099999",
+            "value": null
+          },
+          "IdFingerPrint": {
+            "tagName": "IdFingerPrint",
+            "guid": "ERC05-000099999",
+            "value": "ERC05-000099999"
+          },
+          "IdFingerPrintVersion": {
+            "tagName": "IdFingerPrintVersion",
+            "guid": "ERC05-000099999",
+            "value": 0
+          },
+          "IdFirmware": {
+            "tagName": "IdFirmware",
+            "guid": "ERC05-000099999",
+            "value": "7.32.1.0"
+          },
+          "IdInterfaceList": {
+            "tagName": "IdInterfaceList",
+            "guid": "ERC05-000099999",
+            "value": []
+          },
+          "IdLabelSet": {
+            "tagName": "IdLabelSet",
+            "guid": "ERC05-000099999",
+            "value": null
+          },
+          "IdManufacturer": {
+            "tagName": "IdManufacturer",
+            "guid": "ERC05-000099999",
+            "value": null
+          },
+          "IdModelCode": {
+            "tagName": "IdModelCode",
+            "guid": "ERC05-000099999",
+            "value": "ERC05"
+          },
+          "IdName": {
+            "tagName": "IdName",
+            "guid": "ERC05-000099999",
+            "value": "ERC05-000099999"
+          },
+          "IdSerialNumber": {
+            "tagName": "IdSerialNumber",
+            "guid": "ERC05-000099999",
+            "value": "ERC05-000099999"
+          },
+          "IdSystemImageVersion": {
+            "tagName": "IdSystemImageVersion",
+            "guid": "ERC05-000099999",
+            "value": 72101000
+          },
+          "IdTimezone": {
+            "tagName": "IdTimezone",
+            "guid": "ERC05-000099999",
+            "value": "Europe/Berlin"
+          },
+          "PasswordLock": {
+            "tagName": "PasswordLock",
+            "guid": "ERC05-000099999",
+            "value": null
+          },
+          "StateAction": {
+            "tagName": "StateAction",
+            "guid": "ERC05-000099999",
+            "value": {
+              "progress": -1
+            }
+          },
+          "StateDevice": {
+            "tagName": "StateDevice",
+            "guid": "ERC05-000099999",
+            "value": "OK"
+          },
+          "StateErrorList": {
+            "tagName": "StateErrorList",
+            "guid": "ERC05-000099999",
+            "value": []
+          },
+          "StateLockedIsSet": {
+            "tagName": "StateLockedIsSet",
+            "guid": "ERC05-000099999",
+            "value": false
+          },
+          "StateVisibleIsSet": {
+            "tagName": "StateVisibleIsSet",
+            "guid": "ERC05-000099999",
+            "value": false
+          },
+          "TimeSinceStart": {
+            "tagName": "TimeSinceStart",
+            "guid": "ERC05-000099999",
+            "value": 8283900008
+          }
+        }
+      },
+      {
+        "guid": "urn:kiwigrid:gridflow:ERC05-000099999",
+        "deviceModel": [
+          {
+            "deviceClass": "com.kiwigrid.lib.device.Device"
+          },
+          {
+            "deviceClass": "com.kiwigrid.kiwiapp.gridflow.GridFlow"
+          }
+        ],
+        "tagValues": {
+          "IdManufacturer": {
+            "tagName": "IdManufacturer",
+            "guid": "urn:kiwigrid:gridflow:ERC05-000099999",
+            "value": null
+          },
+          "IdModelCode": {
+            "tagName": "IdModelCode",
+            "guid": "urn:kiwigrid:gridflow:ERC05-000099999",
+            "value": null
+          },
+          "IdName": {
+            "tagName": "IdName",
+            "guid": "urn:kiwigrid:gridflow:ERC05-000099999",
+            "value": "GridFlow"
+          },
+          "StateDevice": {
+            "tagName": "StateDevice",
+            "guid": "urn:kiwigrid:gridflow:ERC05-000099999",
+            "value": "OK"
+          }
+        }
+      }
+    ]
+  }
+}
