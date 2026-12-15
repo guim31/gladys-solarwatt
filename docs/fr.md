@@ -150,6 +150,8 @@ Le widget ne fait jamais travailler le Manager davantage : il montre la
 dernière mesure. Les tuiles que l'installation ne peut pas mesurer sont
 omises.
 
+Son réglage **Blocs à afficher** masque le graphique ou la liste d'état ; les tuiles restent toujours.
+
 ## Déclencheurs de scène
 
 Dans la rubrique **Intégrations** de l'éditeur de scènes :

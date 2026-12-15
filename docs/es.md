@@ -144,6 +144,8 @@ Edite un panel y añada el widget **Solarwatt**. Muestra, en una sola tarjeta:
 El widget nunca hace trabajar más al Manager: muestra la última lectura. Las
 teselas que la instalación no puede medir se omiten.
 
+Su ajuste **Bloques que mostrar** oculta el gráfico o la lista de estado; las teselas siempre se muestran.
+
 ## Desencadenantes de escena
 
 En el apartado **Integraciones** del editor de escenas:

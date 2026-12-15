@@ -381,7 +381,46 @@
         "de": "Flüsse von Solarproduktion, Haus, Netz und Batterie, Produktion heute.",
         "es": "Flujos de producción solar, casa, red y batería, producción de hoy."
       },
-      "icon": "sun"
+      "icon": "sun",
+      "settings": [
+        {
+          "key": "blocks",
+          "type": "multi_select",
+          "label": {
+            "en": "Blocks to show",
+            "fr": "Blocs à afficher",
+            "de": "Angezeigte Blöcke",
+            "es": "Bloques que mostrar"
+          },
+          "description": {
+            "en": "The tiles always show. Leave empty to show everything.",
+            "fr": "Les tuiles s'affichent toujours. Laissez vide pour tout afficher.",
+            "de": "Die Kacheln werden immer angezeigt. Leer lassen, um alles anzuzeigen.",
+            "es": "Las teselas siempre se muestran. Déjelo vacío para mostrarlo todo."
+          },
+          "required": false,
+          "options": [
+            {
+              "value": "chart",
+              "label": {
+                "en": "24-hour graph",
+                "fr": "Graphique sur 24 heures",
+                "de": "24-Stunden-Diagramm",
+                "es": "Gráfico de 24 horas"
+              }
+            },
+            {
+              "value": "status",
+              "label": {
+                "en": "Status list",
+                "fr": "Liste d'état",
+                "de": "Statusliste",
+                "es": "Lista de estado"
+              }
+            }
+          ]
+        }
+      ]
     }
   ]
 }

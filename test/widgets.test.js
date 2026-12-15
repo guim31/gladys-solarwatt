@@ -11,8 +11,8 @@ import { createWorld } from './helpers/world.js';
 import { PRO_SYSTEMS } from './helpers/fakeManager.js';
 import { ratios } from '../src/widgets.js';
 
-async function widget(world) {
-  const ack = await world.gladys.fake.widgetGet('energy_flow', { language: 'fr' });
+async function widget(world, settings = {}) {
+  const ack = await world.gladys.fake.widgetGet('energy_flow', { language: 'fr', settings });
   assert.equal(ack.success, true, ack.error);
   return ack.data.content;
 }
@@ -147,4 +147,19 @@ test('ratios: self-consumption and self-sufficiency, bounded, null when unknown'
     selfConsumption: 0,
     autonomy: null,
   });
+});
+
+test('the graph and the status list can be hidden, the tiles stay', async () => {
+  const world = await createWorld({ system: 'pro_myreserve' });
+  const types = async (settings) =>
+    (await widget(world, settings)).components.map((component) => component.type);
+  assert.deepEqual(await types({ blocks: ['status'] }), [...Array(6).fill('value'), 'status']);
+  assert.deepEqual(await types({ blocks: ['chart'] }), [...Array(6).fill('value'), 'chart']);
+  assert.deepEqual(await types({ blocks: [] }), [...Array(6).fill('value'), 'chart', 'status']);
+  assert.deepEqual(await types({ blocks: ['unknown'] }), [
+    ...Array(6).fill('value'),
+    'chart',
+    'status',
+  ]);
+  await world.app.stop();
 });

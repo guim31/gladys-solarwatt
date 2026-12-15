@@ -147,6 +147,8 @@ einer Karte:
 Das Widget lässt den Manager nie mehr arbeiten: Es zeigt den letzten Messwert.
 Kacheln, die die Anlage nicht messen kann, entfallen.
 
+Die Einstellung **Angezeigte Blöcke** blendet das Diagramm oder die Statusliste aus; die Kacheln bleiben immer.
+
 ## Szenen-Auslöser
 
 Unter **Integrationen** im Szenen-Editor:

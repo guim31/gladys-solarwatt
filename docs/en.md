@@ -142,6 +142,8 @@ Edit a dashboard and add the **Solarwatt** widget. It shows, in one card:
 The widget never makes the Manager work more: it shows the last reading. Tiles
 the installation cannot measure are left out.
 
+Its **Blocks to show** setting hides the graph or the status list; the tiles always show.
+
 ## Scene triggers
 
 Under **Integrations** in the scene editor:

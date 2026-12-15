@@ -27,7 +27,13 @@ import { createDayEnergyTracker } from './dayEnergy.js';
 import { createTriggerWatcher } from './triggers.js';
 import { createIssueLog } from './issues.js';
 import { MESSAGES } from './i18n.js';
-import { WIDGET_KEY, buildFlowContent, noDataContent, notConfiguredContent } from './widgets.js';
+import {
+  WIDGET_KEY,
+  blocksFrom,
+  buildFlowContent,
+  noDataContent,
+  notConfiguredContent,
+} from './widgets.js';
 
 export const ACTIONS = { testConnection: 'test_connection' };
 export const WIDGETS = [WIDGET_KEY];
@@ -383,7 +389,7 @@ export function createApp({
       });
     },
 
-    async widgetGet() {
+    async widgetGet(settings) {
       if (!isConfigured(config) || !service) {
         return notConfiguredContent();
       }
@@ -408,6 +414,7 @@ export function createApp({
         today,
         created: features,
         timeZone,
+        blocks: blocksFrom(settings),
       });
     },
   };
@@ -430,7 +437,7 @@ export function createApp({
       gladys.onDeviceUpdated((device) => handlers.deviceChanged(device));
       gladys.onDeviceDeleted(() => nudgeWidget(true));
       gladys.onAction(ACTIONS.testConnection, () => handlers.testConnection());
-      gladys.onWidgetGet(WIDGET_KEY, () => handlers.widgetGet());
+      gladys.onWidgetGet(WIDGET_KEY, ({ settings } = {}) => handlers.widgetGet(settings));
       gladys.onConfigUpdated(async (raw) => {
         logger.info('Configuration updated');
         await applyConfig(raw);

@@ -17,6 +17,16 @@ import { INSTALLATION_FEATURES, installationIds } from './devices/installation.j
 import { BATTERY_FEATURES, batteryIds } from './devices/battery.js';
 
 export const WIDGET_KEY = 'energy_flow';
+// The optional blocks, as the widget setting `blocks` lists them (empty: all).
+export const WIDGET_BLOCKS = ['chart', 'status'];
+
+/** The blocks to show, from the widget settings. */
+export function blocksFrom(settings) {
+  const chosen = Array.isArray(settings?.blocks)
+    ? settings.blocks.filter((block) => WIDGET_BLOCKS.includes(block))
+    : [];
+  return new Set(chosen.length > 0 ? chosen : WIDGET_BLOCKS);
+}
 export const WIDGET_TTL_SECONDS = 60;
 
 /** A sentence instead of data (not configured, nothing read yet). */
@@ -89,9 +99,18 @@ function tile(created, { label, icon, externalId, value, unit }) {
  * @param {number|null} input.today Wh produced today
  * @param {Set<string>} input.created feature external ids of the devices Gladys has
  * @param {string} [input.timeZone]
+ * @param {Set<string>} [input.blocks] the optional blocks to show (blocksFrom)
  * @returns {object} the widget content
  */
-export function buildFlowContent({ gladys, inventory, snapshot, today, created, timeZone }) {
+export function buildFlowContent({
+  gladys,
+  inventory,
+  snapshot,
+  today,
+  created,
+  timeZone,
+  blocks = new Set(WIDGET_BLOCKS),
+}) {
   const ids = installationIds(gladys, inventory);
   const { site } = snapshot;
   const { hasGrid, hasLoad, hasCounters } = inventory.system;
@@ -176,7 +195,7 @@ export function buildFlowContent({ gladys, inventory, snapshot, today, created, 
   const charted = [ids.feature(F.pvPower), ...(hasLoad ? [ids.feature(F.housePower)] : [])].filter(
     (externalId) => created.has(externalId),
   );
-  if (charted.length > 0) {
+  if (blocks.has('chart') && charted.length > 0) {
     components.push({
       type: 'chart',
       title: WIDGET_TEXT.chartTitle,
@@ -186,10 +205,12 @@ export function buildFlowContent({ gladys, inventory, snapshot, today, created, 
     });
   }
 
-  components.push({
-    type: 'status',
-    items: statusItems({ inventory, snapshot, readings, timeZone }),
-  });
+  if (blocks.has('status')) {
+    components.push({
+      type: 'status',
+      items: statusItems({ inventory, snapshot, readings, timeZone }),
+    });
+  }
   return { ttl_seconds: WIDGET_TTL_SECONDS, components };
 }
 
