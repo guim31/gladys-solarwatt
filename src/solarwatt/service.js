@@ -49,7 +49,7 @@ export function createSolarwattService({ client, store, hasPassword, now = () =>
     try {
       return { kind: 'pro', body: await client.readWizard() };
     } catch (err) {
-      if (!(err instanceof SolarwattError) || err.unreachable) {
+      if (!(err instanceof SolarwattError) || !err.notPro) {
         throw err;
       }
       if (!hasPassword) {
@@ -151,6 +151,11 @@ export function createSolarwattService({ client, store, hasPassword, now = () =>
     },
     get snapshot() {
       return snapshot;
+    },
+
+    /** Try a refused password again at the next reading. */
+    resetAuth() {
+      client.resetAuth();
     },
 
     /** The inventory kept in /data, when it was read from the same address. */

@@ -133,3 +133,28 @@ test('the login page of the Manager flex is recognized', () => {
   assert.ok(looksLikeLoginPage(fixture('flex_login_page.html')));
   assert.ok(!looksLikeLoginPage('{"production":0}'));
 });
+
+test('Manager flex: no data right after an accepted login is not a wrong password', async () => {
+  const manager = createFakeManager('flex_pv');
+  const request = async (url, options) =>
+    url.endsWith('/energy-overview')
+      ? { status: 200, headers: { 'content-type': 'text/html' }, body: '<html>maintenance</html>' }
+      : manager.request(url, options);
+  const client = createClient({ baseUrl: 'http://192.0.2.10', password: FLEX_PASSWORD, request });
+  const err = await client.readOverview().catch((error) => error);
+  assert.equal(err.kind, 'http');
+});
+
+test('EnergyManager pro path answering 500: an error, not "a Manager flex"', async () => {
+  const client = createClient({
+    baseUrl: 'http://192.0.2.10',
+    request: async () => ({ status: 500, headers: {}, body: '' }),
+  });
+  const err = await client.readWizard().catch((error) => error);
+  assert.equal(err.notPro, false);
+  const notFound = createClient({
+    baseUrl: 'http://192.0.2.10',
+    request: async () => ({ status: 404, headers: {}, body: '' }),
+  });
+  assert.equal((await notFound.readWizard().catch((error) => error)).notPro, true);
+});

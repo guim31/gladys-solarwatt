@@ -99,6 +99,7 @@ export function createApp({
   let running = null; // the cycle in progress
   let lastCycleAt = -Infinity;
   let lastNudgeAt = -Infinity;
+  let widgetReadAt = -Infinity; // the last reading made for the widget
   let today = null; // Wh produced today
   let reachable = null; // null: not known yet
 
@@ -314,11 +315,15 @@ export function createApp({
       });
       triggers.reset();
       reachable = null;
+      today = null;
       if (await service.load()) {
         // Known from a previous run: the devices are there even if the
         // Manager does not answer right now.
         await publishDevices();
       }
+    } else {
+      // Saved again: a refused password is tried again at once.
+      service.resetAuth();
     }
     // The discovery has just read everything: its states are published as
     // they are, the timer takes over from there.
@@ -364,9 +369,10 @@ export function createApp({
       if (!service || !devices.has(device.external_id)) {
         return;
       }
-      if (service.snapshot) {
+      // A Manager that does not answer: no stale reading dated now.
+      if (service.snapshot && reachable !== false) {
         await publishSnapshot();
-      } else {
+      } else if (!service.snapshot) {
         await cycle();
       }
       nudgeWidget(true);
@@ -377,6 +383,8 @@ export function createApp({
       if (!isConfigured(config)) {
         throw new ActionFailure(config.hostValid ? MESSAGES.notConfigured : MESSAGES.invalidHost);
       }
+      // An explicit request: a refused password is tried again at once.
+      service?.resetAuth();
       let result;
       try {
         result = await readAndPublish({ publish: true });
@@ -397,8 +405,11 @@ export function createApp({
       // Without any device added, no cycle runs: read for the widget, at the
       // configured pace at most.
       if (service.inventory && devices.size === 0) {
-        const age = now() - (service.snapshot?.fetchedAt ?? -Infinity);
-        if (age >= config.pollIntervalMs) {
+        const last = Math.max(widgetReadAt, service.snapshot?.fetchedAt ?? -Infinity);
+        if (now() - last >= config.pollIntervalMs) {
+          // Counted even when it fails: a Manager down must not cost a
+          // timeout at every widget request.
+          widgetReadAt = now();
           await readAndPublish().catch((err) =>
             logger.debug(`Widget: Manager not read (${err.message})`),
           );

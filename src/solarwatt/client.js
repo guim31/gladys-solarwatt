@@ -47,11 +47,14 @@ export class SolarwattError extends Error {
    * @param {string} message never with the password
    * @param {{ kind: 'network'|'timeout'|'http'|'format'|'auth'|'password_required', status?: number }} details
    */
-  constructor(message, { kind, status }) {
+  constructor(message, { kind, status, notPro = false }) {
     super(message);
     this.name = 'SolarwattError';
     this.kind = kind;
     this.status = status;
+    // The EnergyManager pro path is absent here (404, login page...): a
+    // Manager flex, or another device.
+    this.notPro = notPro;
   }
 
   /** The Manager did not answer at all (off, wrong address). */
@@ -104,9 +107,13 @@ export function httpRequest(url, { method = 'GET', headers = {}, body, timeoutMs
         response.on('error', reject);
       },
     );
-    request.on('timeout', () =>
-      request.destroy(new SolarwattError(`no answer within ${timeoutMs} ms`, { kind: 'timeout' })),
-    );
+    const timeout = () =>
+      request.destroy(new SolarwattError(`no answer within ${timeoutMs} ms`, { kind: 'timeout' }));
+    // Idle timeout, and an overall deadline: a Manager that drips its answer
+    // must not hold the queue.
+    request.on('timeout', timeout);
+    const deadline = setTimeout(timeout, timeoutMs * 2);
+    request.on('close', () => clearTimeout(deadline));
     request.on('error', reject);
     if (body !== undefined) {
       request.write(body);
@@ -302,7 +309,13 @@ export function createClient({
         continue;
       }
       if (expired) {
-        return refuse();
+        // The login was just accepted: not a password problem (a Manager
+        // rebooting, a maintenance page). The next cycle tries again.
+        loggedInAt = null;
+        throw new SolarwattError(`no data on ${path} right after a login`, {
+          kind: 'http',
+          status: response.status,
+        });
       }
       if (response.status !== 200) {
         throw new SolarwattError(`HTTP ${response.status} on ${path}`, {
@@ -339,6 +352,13 @@ export function createClient({
           throw new SolarwattError(`HTTP ${response.status} on ${PATHS.wizard}`, {
             kind: 'http',
             status: response.status,
+            notPro: [401, 403, 404].includes(response.status),
+          });
+        }
+        if (isHtml(response)) {
+          throw new SolarwattError(`a web page on ${PATHS.wizard}, not a device list`, {
+            kind: 'format',
+            notPro: true,
           });
         }
         return parseJson(response, PATHS.wizard);
@@ -352,20 +372,28 @@ export function createClient({
 
     /**
      * The public description of a Manager flex (serial number, versions);
-     * null when this firmware has none.
+     * null when this firmware has none (404). Any other failure is thrown: the
+     * serial number becomes the identity, a glitch must not replace it.
      */
     readGatewayInfo() {
       return enqueue(async () => {
         const response = await get(PATHS.gatewayInfo);
-        if (response.status !== 200 || isHtml(response)) {
+        if (response.status === 404) {
           return null;
         }
-        try {
-          return JSON.parse(response.body);
-        } catch {
-          return null;
+        if (response.status !== 200) {
+          throw new SolarwattError(`HTTP ${response.status} on ${PATHS.gatewayInfo}`, {
+            kind: 'http',
+            status: response.status,
+          });
         }
+        return parseJson(response, PATHS.gatewayInfo);
       });
+    },
+
+    /** Forget a refused password: the user saved the configuration again. */
+    resetAuth() {
+      authFailure = null;
     },
   };
 }

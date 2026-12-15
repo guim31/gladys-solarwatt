@@ -338,3 +338,49 @@ test('credentials typed in the address never reach the logs nor Gladys', async (
   );
   await world.app.stop();
 });
+
+test('a refused password is tried again at once when the configuration is saved', async () => {
+  const world = await createWorld({
+    system: 'flex_pv',
+    config: { password: 'not-the-password' },
+    create: false,
+  });
+  assert.equal(world.manager.count(PATHS.login), 1);
+  // Fixed on the Manager itself, then "Save" with the same values.
+  world.manager.password = 'not-the-password';
+  await world.gladys.fake.configUpdated({ host: '192.0.2.10', password: 'not-the-password' });
+  assert.equal(world.manager.count(PATHS.login), 2);
+  assert.equal(world.gladys.fake.connectionStatus.connected, true);
+  await world.app.stop();
+});
+
+test('a gateway info that fails is retried, never replaced by the address', async () => {
+  const world = await createWorld({
+    system: 'flex_battery',
+    create: false,
+    before: (manager) => {
+      const original = manager.request;
+      manager.request = async (url, options) =>
+        url.endsWith('/gateway/info') && manager.gatewayBroken
+          ? { status: 503, headers: { 'content-type': 'text/html' }, body: '<html>busy</html>' }
+          : original(url, options);
+      manager.gatewayBroken = true;
+    },
+  });
+  assert.deepEqual(world.gladys.fake.discoveredDevices, []);
+  world.manager.gatewayBroken = false;
+  await world.gladys.fake.scanRequest();
+  assert.ok(world.device('installation:EMF-0000TEST01'));
+  await world.app.stop();
+});
+
+test('without devices and the Manager down, the widget does not wait at every request', async () => {
+  const world = await createWorld({ system: 'pro_varta', create: false });
+  world.manager.goDown();
+  world.clock.advance(20000);
+  const before = world.manager.requests.length;
+  await world.gladys.fake.widgetGet('energy_flow');
+  await world.gladys.fake.widgetGet('energy_flow');
+  assert.equal(world.manager.requests.length, before + 1);
+  await world.app.stop();
+});
