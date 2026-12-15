@@ -167,6 +167,9 @@ to `ghcr.io/guim31/gladys-solarwatt`, tags and publishes the GitHub Release.
   [**energymanager**](https://github.com/iobroker-community-adapters/ioBroker.energymanager)
   (MIT) and [**homebridge-kiwigrid**](https://github.com/awaescher/homebridge-kiwigrid)
   by Andreas Wäscher (Apache 2.0): the Kiwigrid tags and the reading pace.
+- Cover: the Solarwatt logo from
+  [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:SOLARWATT_Marke_deutsch.jpg)
+  (the logo of the brand, for identification only).
 
 ## License
 
