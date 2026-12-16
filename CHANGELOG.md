@@ -10,6 +10,8 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+## [1.0.0] - 2026-12-16
+
 ### Added
 
 - Solarwatt installations in Gladys, read on the local network from the
@@ -33,3 +35,6 @@ the notes of the version's GitHub Release.
   Manager does not answer or refuses the password).
 - Feature names and texts in English, French, German and Spanish; developed
   without the hardware, feedback welcome.
+
+[Unreleased]: https://github.com/guim31/gladys-solarwatt/compare/v1.0.0...HEAD
+[1.0.0]: https://github.com/guim31/gladys-solarwatt/releases/tag/v1.0.0
