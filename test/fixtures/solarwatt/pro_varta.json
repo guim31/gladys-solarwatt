@@ -1,0 +1,897 @@
+{
+  "result": {
+    "items": [
+      {
+        "guid": "ERB04-REDACTED",
+        "deviceModel": [
+          {
+            "deviceClass": "com.kiwigrid.lib.device.Device"
+          },
+          {
+            "deviceClass": "com.kiwigrid.devices.em.EnergyManager"
+          }
+        ],
+        "tagValues": {
+          "Command": {
+            "tagName": "Command",
+            "guid": "ERB04-REDACTED",
+            "value": null
+          },
+          "DateCloudLastSeen": {
+            "tagName": "DateCloudLastSeen",
+            "guid": "ERB04-REDACTED",
+            "value": 1723622703176
+          },
+          "ExchangeDevice": {
+            "tagName": "ExchangeDevice",
+            "guid": "ERB04-REDACTED",
+            "value": null
+          },
+          "FractionCPULoadAverageLastFifteenMinutes": {
+            "tagName": "FractionCPULoadAverageLastFifteenMinutes",
+            "guid": "ERB04-REDACTED",
+            "value": null
+          },
+          "FractionCPULoadAverageLastFiveMinutes": {
+            "tagName": "FractionCPULoadAverageLastFiveMinutes",
+            "guid": "ERB04-REDACTED",
+            "value": null
+          },
+          "FractionCPULoadAverageLastMinute": {
+            "tagName": "FractionCPULoadAverageLastMinute",
+            "guid": "ERB04-REDACTED",
+            "value": null
+          },
+          "FractionCPULoadKernel": {
+            "tagName": "FractionCPULoadKernel",
+            "guid": "ERB04-REDACTED",
+            "value": 0.13
+          },
+          "FractionCPULoadTotal": {
+            "tagName": "FractionCPULoadTotal",
+            "guid": "ERB04-REDACTED",
+            "value": 0.54
+          },
+          "FractionCPULoadUser": {
+            "tagName": "FractionCPULoadUser",
+            "guid": "ERB04-REDACTED",
+            "value": 0.37
+          },
+          "IdBootLoaderVersion": {
+            "tagName": "IdBootLoaderVersion",
+            "guid": "ERB04-REDACTED",
+            "value": "g301ff18"
+          },
+          "IdDriver": {
+            "tagName": "IdDriver",
+            "guid": "ERB04-REDACTED",
+            "value": "com.kiwigrid.core/com.kiwigrid.lib.ddk.driver.StaticDeviceDriver"
+          },
+          "IdDriverList": {
+            "tagName": "IdDriverList",
+            "guid": "ERB04-REDACTED",
+            "value": null
+          },
+          "IdFingerPrint": {
+            "tagName": "IdFingerPrint",
+            "guid": "ERB04-REDACTED",
+            "value": "ERB04-REDACTED"
+          },
+          "IdFingerPrintVersion": {
+            "tagName": "IdFingerPrintVersion",
+            "guid": "ERB04-REDACTED",
+            "value": 0
+          },
+          "IdFirmware": {
+            "tagName": "IdFirmware",
+            "guid": "ERB04-REDACTED",
+            "value": "7.46.16.0"
+          },
+          "IdInterfaceList": {
+            "tagName": "IdInterfaceList",
+            "guid": "ERB04-REDACTED",
+            "value": []
+          },
+          "IdLabelSet": {
+            "tagName": "IdLabelSet",
+            "guid": "ERB04-REDACTED",
+            "value": null
+          },
+          "IdManufacturer": {
+            "tagName": "IdManufacturer",
+            "guid": "ERB04-REDACTED",
+            "value": null
+          },
+          "IdModelCode": {
+            "tagName": "IdModelCode",
+            "guid": "ERB04-REDACTED",
+            "value": "ERB04"
+          },
+          "IdName": {
+            "tagName": "IdName",
+            "guid": "ERB04-REDACTED",
+            "value": "ERB04-REDACTED"
+          },
+          "IdSerialNumber": {
+            "tagName": "IdSerialNumber",
+            "guid": "ERB04-REDACTED",
+            "value": "ERB04-REDACTED"
+          },
+          "IdSystemImageVersion": {
+            "tagName": "IdSystemImageVersion",
+            "guid": "ERB04-REDACTED",
+            "value": 72704000
+          },
+          "IdTimezone": {
+            "tagName": "IdTimezone",
+            "guid": "ERB04-REDACTED",
+            "value": "REDACTED"
+          },
+          "PasswordLock": {
+            "tagName": "PasswordLock",
+            "guid": "ERB04-REDACTED",
+            "value": null
+          },
+          "StateAction": {
+            "tagName": "StateAction",
+            "guid": "ERB04-REDACTED",
+            "value": {
+              "progress": -1
+            }
+          },
+          "StateDevice": {
+            "tagName": "StateDevice",
+            "guid": "ERB04-REDACTED",
+            "value": "OK"
+          },
+          "StateErrorList": {
+            "tagName": "StateErrorList",
+            "guid": "ERB04-REDACTED",
+            "value": []
+          },
+          "StateLockedIsSet": {
+            "tagName": "StateLockedIsSet",
+            "guid": "ERB04-REDACTED",
+            "value": false
+          },
+          "StateVisibleIsSet": {
+            "tagName": "StateVisibleIsSet",
+            "guid": "ERB04-REDACTED",
+            "value": false
+          },
+          "TimeSinceStart": {
+            "tagName": "TimeSinceStart",
+            "guid": "ERB04-REDACTED",
+            "value": 158288850
+          }
+        }
+      },
+      {
+        "guid": "89cd2fe0-57bc-4cf6-92d7-1c9b0e22bcbb",
+        "deviceModel": [
+          {
+            "deviceClass": "com.kiwigrid.lib.device.Device"
+          },
+          {
+            "deviceClass": "com.kiwigrid.devices.location.Location"
+          }
+        ],
+        "tagValues": {
+          "CountPersons": {
+            "tagName": "CountPersons",
+            "guid": "89cd2fe0-57bc-4cf6-92d7-1c9b0e22bcbb",
+            "value": 42
+          },
+          "DatePowerConsumptionForecastStart": {
+            "tagName": "DatePowerConsumptionForecastStart",
+            "guid": "89cd2fe0-57bc-4cf6-92d7-1c9b0e22bcbb",
+            "value": 1637653500000
+          },
+          "DatePowerProductionForecastStart": {
+            "tagName": "DatePowerProductionForecastStart",
+            "guid": "89cd2fe0-57bc-4cf6-92d7-1c9b0e22bcbb",
+            "value": null
+          },
+          "IdDriver": {
+            "tagName": "IdDriver",
+            "guid": "89cd2fe0-57bc-4cf6-92d7-1c9b0e22bcbb",
+            "value": "com.kiwigrid.devices.location/com.kiwigrid.lib.driver.virtual.VirtualDriver"
+          },
+          "IdFingerPrint": {
+            "tagName": "IdFingerPrint",
+            "guid": "89cd2fe0-57bc-4cf6-92d7-1c9b0e22bcbb",
+            "value": "89cd2fe0-57bc-4cf6-92d7-1c9b0e22bcbb"
+          },
+          "IdFingerPrintVersion": {
+            "tagName": "IdFingerPrintVersion",
+            "guid": "89cd2fe0-57bc-4cf6-92d7-1c9b0e22bcbb",
+            "value": 0
+          },
+          "IdFirmware": {
+            "tagName": "IdFirmware",
+            "guid": "89cd2fe0-57bc-4cf6-92d7-1c9b0e22bcbb",
+            "value": null
+          },
+          "IdInterfaceList": {
+            "tagName": "IdInterfaceList",
+            "guid": "89cd2fe0-57bc-4cf6-92d7-1c9b0e22bcbb",
+            "value": []
+          },
+          "IdLabelSet": {
+            "tagName": "IdLabelSet",
+            "guid": "89cd2fe0-57bc-4cf6-92d7-1c9b0e22bcbb",
+            "value": null
+          },
+          "IdManufacturer": {
+            "tagName": "IdManufacturer",
+            "guid": "89cd2fe0-57bc-4cf6-92d7-1c9b0e22bcbb",
+            "value": null
+          },
+          "IdModelCode": {
+            "tagName": "IdModelCode",
+            "guid": "89cd2fe0-57bc-4cf6-92d7-1c9b0e22bcbb",
+            "value": null
+          },
+          "IdName": {
+            "tagName": "IdName",
+            "guid": "89cd2fe0-57bc-4cf6-92d7-1c9b0e22bcbb",
+            "value": "Standort 1"
+          },
+          "IdSerialNumber": {
+            "tagName": "IdSerialNumber",
+            "guid": "89cd2fe0-57bc-4cf6-92d7-1c9b0e22bcbb",
+            "value": null
+          },
+          "PasswordLock": {
+            "tagName": "PasswordLock",
+            "guid": "89cd2fe0-57bc-4cf6-92d7-1c9b0e22bcbb",
+            "value": null
+          },
+          "PowerBuffered": {
+            "tagName": "PowerBuffered",
+            "guid": "89cd2fe0-57bc-4cf6-92d7-1c9b0e22bcbb",
+            "value": 0
+          },
+          "PowerBufferedFromGrid": {
+            "tagName": "PowerBufferedFromGrid",
+            "guid": "89cd2fe0-57bc-4cf6-92d7-1c9b0e22bcbb",
+            "value": 0
+          },
+          "PowerBufferedFromProducers": {
+            "tagName": "PowerBufferedFromProducers",
+            "guid": "89cd2fe0-57bc-4cf6-92d7-1c9b0e22bcbb",
+            "value": 0
+          },
+          "PowerConsumed": {
+            "tagName": "PowerConsumed",
+            "guid": "89cd2fe0-57bc-4cf6-92d7-1c9b0e22bcbb",
+            "value": 1701.1
+          },
+          "PowerConsumedFromGrid": {
+            "tagName": "PowerConsumedFromGrid",
+            "guid": "89cd2fe0-57bc-4cf6-92d7-1c9b0e22bcbb",
+            "value": 242.0999999999999
+          },
+          "PowerConsumedFromProducers": {
+            "tagName": "PowerConsumedFromProducers",
+            "guid": "89cd2fe0-57bc-4cf6-92d7-1c9b0e22bcbb",
+            "value": 1279
+          },
+          "PowerConsumedFromStorage": {
+            "tagName": "PowerConsumedFromStorage",
+            "guid": "89cd2fe0-57bc-4cf6-92d7-1c9b0e22bcbb",
+            "value": 180
+          },
+          "PowerConsumptionForecastNow": {
+            "tagName": "PowerConsumptionForecastNow",
+            "guid": "89cd2fe0-57bc-4cf6-92d7-1c9b0e22bcbb",
+            "value": null
+          },
+          "PowerIn": {
+            "tagName": "PowerIn",
+            "guid": "89cd2fe0-57bc-4cf6-92d7-1c9b0e22bcbb",
+            "value": 242.10000000000002
+          },
+          "PowerOut": {
+            "tagName": "PowerOut",
+            "guid": "89cd2fe0-57bc-4cf6-92d7-1c9b0e22bcbb",
+            "value": 0
+          },
+          "PowerOutFromProducers": {
+            "tagName": "PowerOutFromProducers",
+            "guid": "89cd2fe0-57bc-4cf6-92d7-1c9b0e22bcbb",
+            "value": 0
+          },
+          "PowerOutFromStorage": {
+            "tagName": "PowerOutFromStorage",
+            "guid": "89cd2fe0-57bc-4cf6-92d7-1c9b0e22bcbb",
+            "value": 0
+          },
+          "PowerProduced": {
+            "tagName": "PowerProduced",
+            "guid": "89cd2fe0-57bc-4cf6-92d7-1c9b0e22bcbb",
+            "value": 1279
+          },
+          "PowerProductionForecastNow": {
+            "tagName": "PowerProductionForecastNow",
+            "guid": "89cd2fe0-57bc-4cf6-92d7-1c9b0e22bcbb",
+            "value": null
+          },
+          "PowerReleased": {
+            "tagName": "PowerReleased",
+            "guid": "89cd2fe0-57bc-4cf6-92d7-1c9b0e22bcbb",
+            "value": 180
+          },
+          "PowerSelfConsumed": {
+            "tagName": "PowerSelfConsumed",
+            "guid": "89cd2fe0-57bc-4cf6-92d7-1c9b0e22bcbb",
+            "value": 1279
+          },
+          "PowerSelfSupplied": {
+            "tagName": "PowerSelfSupplied",
+            "guid": "89cd2fe0-57bc-4cf6-92d7-1c9b0e22bcbb",
+            "value": 1459
+          },
+          "PriceWorkIn": {
+            "tagName": "PriceWorkIn",
+            "guid": "89cd2fe0-57bc-4cf6-92d7-1c9b0e22bcbb",
+            "value": 27
+          },
+          "StateDevice": {
+            "tagName": "StateDevice",
+            "guid": "89cd2fe0-57bc-4cf6-92d7-1c9b0e22bcbb",
+            "value": "OK"
+          },
+          "StateErrorList": {
+            "tagName": "StateErrorList",
+            "guid": "89cd2fe0-57bc-4cf6-92d7-1c9b0e22bcbb",
+            "value": []
+          },
+          "StateLockedIsSet": {
+            "tagName": "StateLockedIsSet",
+            "guid": "89cd2fe0-57bc-4cf6-92d7-1c9b0e22bcbb",
+            "value": false
+          },
+          "StateVisibleIsSet": {
+            "tagName": "StateVisibleIsSet",
+            "guid": "89cd2fe0-57bc-4cf6-92d7-1c9b0e22bcbb",
+            "value": true
+          },
+          "TimePowerConsumptionForecastGranularity": {
+            "tagName": "TimePowerConsumptionForecastGranularity",
+            "guid": "89cd2fe0-57bc-4cf6-92d7-1c9b0e22bcbb",
+            "value": 900000
+          },
+          "TimePowerProductionForecastGranularity": {
+            "tagName": "TimePowerProductionForecastGranularity",
+            "guid": "89cd2fe0-57bc-4cf6-92d7-1c9b0e22bcbb",
+            "value": null
+          },
+          "WorkBuffered": {
+            "tagName": "WorkBuffered",
+            "guid": "89cd2fe0-57bc-4cf6-92d7-1c9b0e22bcbb",
+            "value": 2662426.130459802
+          },
+          "WorkBufferedFromGrid": {
+            "tagName": "WorkBufferedFromGrid",
+            "guid": "89cd2fe0-57bc-4cf6-92d7-1c9b0e22bcbb",
+            "value": 891005.1911268643
+          },
+          "WorkBufferedFromProducers": {
+            "tagName": "WorkBufferedFromProducers",
+            "guid": "89cd2fe0-57bc-4cf6-92d7-1c9b0e22bcbb",
+            "value": 1771403.0852477956
+          },
+          "WorkConsumed": {
+            "tagName": "WorkConsumed",
+            "guid": "89cd2fe0-57bc-4cf6-92d7-1c9b0e22bcbb",
+            "value": 28877960.43635118
+          },
+          "WorkConsumedFromGrid": {
+            "tagName": "WorkConsumedFromGrid",
+            "guid": "89cd2fe0-57bc-4cf6-92d7-1c9b0e22bcbb",
+            "value": 21255254.03445516
+          },
+          "WorkConsumedFromProducers": {
+            "tagName": "WorkConsumedFromProducers",
+            "guid": "89cd2fe0-57bc-4cf6-92d7-1c9b0e22bcbb",
+            "value": 5892288.943236668
+          },
+          "WorkConsumedFromStorage": {
+            "tagName": "WorkConsumedFromStorage",
+            "guid": "89cd2fe0-57bc-4cf6-92d7-1c9b0e22bcbb",
+            "value": 1730337.4804347719
+          },
+          "WorkIn": {
+            "tagName": "WorkIn",
+            "guid": "89cd2fe0-57bc-4cf6-92d7-1c9b0e22bcbb",
+            "value": 22031422.031689182
+          },
+          "WorkOut": {
+            "tagName": "WorkOut",
+            "guid": "89cd2fe0-57bc-4cf6-92d7-1c9b0e22bcbb",
+            "value": 12553753.776147554
+          },
+          "WorkOutFromProducers": {
+            "tagName": "WorkOutFromProducers",
+            "guid": "89cd2fe0-57bc-4cf6-92d7-1c9b0e22bcbb",
+            "value": 6742510.6176220765
+          },
+          "WorkOutFromStorage": {
+            "tagName": "WorkOutFromStorage",
+            "guid": "89cd2fe0-57bc-4cf6-92d7-1c9b0e22bcbb",
+            "value": 109363.52670975914
+          },
+          "WorkProduced": {
+            "tagName": "WorkProduced",
+            "guid": "89cd2fe0-57bc-4cf6-92d7-1c9b0e22bcbb",
+            "value": 14406253.541602783
+          },
+          "WorkReleased": {
+            "tagName": "WorkReleased",
+            "guid": "89cd2fe0-57bc-4cf6-92d7-1c9b0e22bcbb",
+            "value": 1839709.3861166819
+          },
+          "WorkSelfConsumed": {
+            "tagName": "WorkSelfConsumed",
+            "guid": "89cd2fe0-57bc-4cf6-92d7-1c9b0e22bcbb",
+            "value": 7663733.9967480665
+          },
+          "WorkSelfSupplied": {
+            "tagName": "WorkSelfSupplied",
+            "guid": "89cd2fe0-57bc-4cf6-92d7-1c9b0e22bcbb",
+            "value": 7622660.917113354
+          }
+        }
+      },
+      {
+        "guid": "urn:app:schedule:ERB04-REDACTED",
+        "deviceModel": [
+          {
+            "deviceClass": "com.kiwigrid.lib.device.Device"
+          },
+          {
+            "deviceClass": "com.kiwigrid.application.schedule.ScheduleApp"
+          }
+        ],
+        "tagValues": {
+          "IdManufacturer": {
+            "tagName": "IdManufacturer",
+            "guid": "urn:app:schedule:ERB04-REDACTED",
+            "value": null
+          },
+          "IdModelCode": {
+            "tagName": "IdModelCode",
+            "guid": "urn:app:schedule:ERB04-REDACTED",
+            "value": null
+          },
+          "IdName": {
+            "tagName": "IdName",
+            "guid": "urn:app:schedule:ERB04-REDACTED",
+            "value": "Schedule App"
+          },
+          "StateDevice": {
+            "tagName": "StateDevice",
+            "guid": "urn:app:schedule:ERB04-REDACTED",
+            "value": "OK"
+          }
+        }
+      },
+      {
+        "guid": "urn:varta:batteryconverter:REDACTED",
+        "deviceModel": [
+          {
+            "deviceClass": "com.kiwigrid.lib.device.Device"
+          },
+          {
+            "deviceClass": "com.kiwigrid.devices.inverter.Inverter"
+          },
+          {
+            "deviceClass": "com.kiwigrid.devices.batteryconverter.BatteryConverter"
+          },
+          {
+            "deviceClass": "com.kiwigrid.devices.varta.VartaBatteryConverter"
+          }
+        ],
+        "tagValues": {
+          "ACPower": {
+            "tagName": "ACPower",
+            "guid": "urn:varta:batteryconverter:REDACTED",
+            "value": null
+          },
+          "AvailableModes": {
+            "tagName": "AvailableModes",
+            "guid": "urn:varta:batteryconverter:REDACTED",
+            "value": ["STANDBY", "CHARGING", "DISCHARGING", "AUTOMATIC"]
+          },
+          "ControlEnabled": {
+            "tagName": "ControlEnabled",
+            "guid": "urn:varta:batteryconverter:REDACTED",
+            "value": false
+          },
+          "IdDriver": {
+            "tagName": "IdDriver",
+            "guid": "urn:varta:batteryconverter:REDACTED",
+            "value": "com.kiwigrid.devices.varta/.driver.VartaDriverService"
+          },
+          "IdFingerPrint": {
+            "tagName": "IdFingerPrint",
+            "guid": "urn:varta:batteryconverter:REDACTED",
+            "value": "urn:varta:batteryconverter:REDACTED"
+          },
+          "IdFingerPrintVersion": {
+            "tagName": "IdFingerPrintVersion",
+            "guid": "urn:varta:batteryconverter:REDACTED",
+            "value": 0
+          },
+          "IdFirmware": {
+            "tagName": "IdFirmware",
+            "guid": "urn:varta:batteryconverter:REDACTED",
+            "value": "2.1.6.26"
+          },
+          "IdFirmwareENS": {
+            "tagName": "IdFirmwareENS",
+            "guid": "urn:varta:batteryconverter:REDACTED",
+            "value": "3.0.3.7"
+          },
+          "IdFirmwareWR": {
+            "tagName": "IdFirmwareWR",
+            "guid": "urn:varta:batteryconverter:REDACTED",
+            "value": "1.1.4.1"
+          },
+          "IdInterfaceList": {
+            "tagName": "IdInterfaceList",
+            "guid": "urn:varta:batteryconverter:REDACTED",
+            "value": ["emi://energymanager-rail/eth/0"]
+          },
+          "IdLabelSet": {
+            "tagName": "IdLabelSet",
+            "guid": "urn:varta:batteryconverter:REDACTED",
+            "value": null
+          },
+          "IdManufacturer": {
+            "tagName": "IdManufacturer",
+            "guid": "urn:varta:batteryconverter:REDACTED",
+            "value": "Varta"
+          },
+          "IdModelCode": {
+            "tagName": "IdModelCode",
+            "guid": "urn:varta:batteryconverter:REDACTED",
+            "value": "PULSE"
+          },
+          "IdName": {
+            "tagName": "IdName",
+            "guid": "urn:varta:batteryconverter:REDACTED",
+            "value": "Varta: REDACTED"
+          },
+          "IdSerialNumber": {
+            "tagName": "IdSerialNumber",
+            "guid": "urn:varta:batteryconverter:REDACTED",
+            "value": "REDACTED"
+          },
+          "ModeConverter": {
+            "tagName": "ModeConverter",
+            "guid": "urn:varta:batteryconverter:REDACTED",
+            "value": "DISCHARGING"
+          },
+          "PasswordLock": {
+            "tagName": "PasswordLock",
+            "guid": "urn:varta:batteryconverter:REDACTED",
+            "value": null
+          },
+          "PowerACIn": {
+            "tagName": "PowerACIn",
+            "guid": "urn:varta:batteryconverter:REDACTED",
+            "value": 0
+          },
+          "PowerACInLimit": {
+            "tagName": "PowerACInLimit",
+            "guid": "urn:varta:batteryconverter:REDACTED",
+            "value": 2500
+          },
+          "PowerACInMax": {
+            "tagName": "PowerACInMax",
+            "guid": "urn:varta:batteryconverter:REDACTED",
+            "value": 1800
+          },
+          "PowerACOut": {
+            "tagName": "PowerACOut",
+            "guid": "urn:varta:batteryconverter:REDACTED",
+            "value": 136
+          },
+          "PowerACOutLimit": {
+            "tagName": "PowerACOutLimit",
+            "guid": "urn:varta:batteryconverter:REDACTED",
+            "value": 2500
+          },
+          "PowerACOutMax": {
+            "tagName": "PowerACOutMax",
+            "guid": "urn:varta:batteryconverter:REDACTED",
+            "value": 1600
+          },
+          "PowerInstalledPeak": {
+            "tagName": "PowerInstalledPeak",
+            "guid": "urn:varta:batteryconverter:REDACTED",
+            "value": null
+          },
+          "PowerStringDCIn": {
+            "tagName": "PowerStringDCIn",
+            "guid": "urn:varta:batteryconverter:REDACTED",
+            "value": null
+          },
+          "PowerYieldSum": {
+            "tagName": "PowerYieldSum",
+            "guid": "urn:varta:batteryconverter:REDACTED",
+            "value": null
+          },
+          "StateDevice": {
+            "tagName": "StateDevice",
+            "guid": "urn:varta:batteryconverter:REDACTED",
+            "value": "OK"
+          },
+          "StateEqualizingChargeRequiredIsSet": {
+            "tagName": "StateEqualizingChargeRequiredIsSet",
+            "guid": "urn:varta:batteryconverter:REDACTED",
+            "value": null
+          },
+          "StateErrorList": {
+            "tagName": "StateErrorList",
+            "guid": "urn:varta:batteryconverter:REDACTED",
+            "value": []
+          },
+          "StateLockedIsSet": {
+            "tagName": "StateLockedIsSet",
+            "guid": "urn:varta:batteryconverter:REDACTED",
+            "value": false
+          },
+          "StateOfCharge": {
+            "tagName": "StateOfCharge",
+            "guid": "urn:varta:batteryconverter:REDACTED",
+            "value": 1
+          },
+          "StateOfChargeMaximumLimit": {
+            "tagName": "StateOfChargeMaximumLimit",
+            "guid": "urn:varta:batteryconverter:REDACTED",
+            "value": null
+          },
+          "StateOfChargeMinimum": {
+            "tagName": "StateOfChargeMinimum",
+            "guid": "urn:varta:batteryconverter:REDACTED",
+            "value": 0
+          },
+          "StateOfChargeMinimumLimit": {
+            "tagName": "StateOfChargeMinimumLimit",
+            "guid": "urn:varta:batteryconverter:REDACTED",
+            "value": null
+          },
+          "StateOfChargeReactivateDischarging": {
+            "tagName": "StateOfChargeReactivateDischarging",
+            "guid": "urn:varta:batteryconverter:REDACTED",
+            "value": null
+          },
+          "StateOfChargeShutDownLimit": {
+            "tagName": "StateOfChargeShutDownLimit",
+            "guid": "urn:varta:batteryconverter:REDACTED",
+            "value": null
+          },
+          "StateVisibleIsSet": {
+            "tagName": "StateVisibleIsSet",
+            "guid": "urn:varta:batteryconverter:REDACTED",
+            "value": true
+          },
+          "TemperatureBattery": {
+            "tagName": "TemperatureBattery",
+            "guid": "urn:varta:batteryconverter:REDACTED",
+            "value": null
+          },
+          "TimeEqualizingChargeRemaining": {
+            "tagName": "TimeEqualizingChargeRemaining",
+            "guid": "urn:varta:batteryconverter:REDACTED",
+            "value": null
+          },
+          "WorkACIn": {
+            "tagName": "WorkACIn",
+            "guid": "urn:varta:batteryconverter:REDACTED",
+            "value": 3058396
+          },
+          "WorkACOut": {
+            "tagName": "WorkACOut",
+            "guid": "urn:varta:batteryconverter:REDACTED",
+            "value": 2242372
+          },
+          "WorkCapacity": {
+            "tagName": "WorkCapacity",
+            "guid": "urn:varta:batteryconverter:REDACTED",
+            "value": 2930
+          },
+          "WorkCharge": {
+            "tagName": "WorkCharge",
+            "guid": "urn:varta:batteryconverter:REDACTED",
+            "value": 29.3
+          }
+        }
+      },
+      {
+        "guid": "urn:app:profile:ERB04-REDACTED",
+        "deviceModel": [
+          {
+            "deviceClass": "com.kiwigrid.lib.device.Device"
+          },
+          {
+            "deviceClass": "com.kiwigrid.application.schedule.ProfileApp"
+          }
+        ],
+        "tagValues": {
+          "IdManufacturer": {
+            "tagName": "IdManufacturer",
+            "guid": "urn:app:profile:ERB04-REDACTED",
+            "value": null
+          },
+          "IdModelCode": {
+            "tagName": "IdModelCode",
+            "guid": "urn:app:profile:ERB04-REDACTED",
+            "value": null
+          },
+          "IdName": {
+            "tagName": "IdName",
+            "guid": "urn:app:profile:ERB04-REDACTED",
+            "value": "Profile App"
+          },
+          "StateDevice": {
+            "tagName": "StateDevice",
+            "guid": "urn:app:profile:ERB04-REDACTED",
+            "value": "OK"
+          }
+        }
+      },
+      {
+        "guid": "urn:kiwigrid:gridflow:ERB04-REDACTED",
+        "deviceModel": [
+          {
+            "deviceClass": "com.kiwigrid.lib.device.Device"
+          },
+          {
+            "deviceClass": "com.kiwigrid.kiwiapp.gridflow.GridFlow"
+          }
+        ],
+        "tagValues": {
+          "IdManufacturer": {
+            "tagName": "IdManufacturer",
+            "guid": "urn:kiwigrid:gridflow:ERB04-REDACTED",
+            "value": null
+          },
+          "IdModelCode": {
+            "tagName": "IdModelCode",
+            "guid": "urn:kiwigrid:gridflow:ERB04-REDACTED",
+            "value": null
+          },
+          "IdName": {
+            "tagName": "IdName",
+            "guid": "urn:kiwigrid:gridflow:ERB04-REDACTED",
+            "value": "GridFlow"
+          },
+          "StateDevice": {
+            "tagName": "StateDevice",
+            "guid": "urn:kiwigrid:gridflow:ERB04-REDACTED",
+            "value": "OK"
+          }
+        }
+      },
+      {
+        "guid": "6a9483fe-30b4-40d5-8b91-9af661dab244",
+        "deviceModel": [
+          {
+            "deviceClass": "com.kiwigrid.lib.device.Device"
+          },
+          {
+            "deviceClass": "com.kiwigrid.devices.pvplant.PVPlant"
+          }
+        ],
+        "tagValues": {
+          "IdManufacturer": {
+            "tagName": "IdManufacturer",
+            "guid": "6a9483fe-30b4-40d5-8b91-9af661dab244",
+            "value": "Kiwigrid"
+          },
+          "IdModelCode": {
+            "tagName": "IdModelCode",
+            "guid": "6a9483fe-30b4-40d5-8b91-9af661dab244",
+            "value": null
+          },
+          "IdName": {
+            "tagName": "IdName",
+            "guid": "6a9483fe-30b4-40d5-8b91-9af661dab244",
+            "value": "PV-Anlage"
+          },
+          "PowerACOut": {
+            "tagName": "PowerACOut",
+            "guid": "6a9483fe-30b4-40d5-8b91-9af661dab244",
+            "value": 1190
+          },
+          "StateDevice": {
+            "tagName": "StateDevice",
+            "guid": "6a9483fe-30b4-40d5-8b91-9af661dab244",
+            "value": "OK"
+          }
+        }
+      },
+      {
+        "guid": "urn:kostal:inverter:REDACTED",
+        "deviceModel": [
+          {
+            "deviceClass": "com.kiwigrid.lib.device.Device"
+          },
+          {
+            "deviceClass": "com.kiwigrid.devices.inverter.Inverter"
+          },
+          {
+            "deviceClass": "com.kiwigrid.devices.kostal.plenticore.KostalInverter"
+          }
+        ],
+        "tagValues": {
+          "IdManufacturer": {
+            "tagName": "IdManufacturer",
+            "guid": "urn:kostal:inverter:REDACTED",
+            "value": "KOSTAL"
+          },
+          "IdModelCode": {
+            "tagName": "IdModelCode",
+            "guid": "urn:kostal:inverter:REDACTED",
+            "value": "PIKO IQ"
+          },
+          "IdName": {
+            "tagName": "IdName",
+            "guid": "urn:kostal:inverter:REDACTED",
+            "value": "KOSTAL PIKO IQ 5.5 Inverter (Nr. REDACTED)"
+          },
+          "PowerACOut": {
+            "tagName": "PowerACOut",
+            "guid": "urn:kostal:inverter:REDACTED",
+            "value": 1190
+          },
+          "StateDevice": {
+            "tagName": "StateDevice",
+            "guid": "urn:kostal:inverter:REDACTED",
+            "value": "OK"
+          }
+        }
+      },
+      {
+        "guid": "urn:sml:09-RE-DA-CT-ED-RE-DA-CT-ED-bf",
+        "deviceModel": [
+          {
+            "deviceClass": "com.kiwigrid.lib.device.Device"
+          },
+          {
+            "deviceClass": "com.kiwigrid.devices.powermeter.PowerMeter"
+          },
+          {
+            "deviceClass": "com.kiwigrid.devices.sml.SMLPowermeter"
+          }
+        ],
+        "tagValues": {
+          "IdManufacturer": {
+            "tagName": "IdManufacturer",
+            "guid": "urn:sml:09-RE-DA-CT-ED-RE-DA-CT-ED-bf",
+            "value": "EMH"
+          },
+          "IdModelCode": {
+            "tagName": "IdModelCode",
+            "guid": "urn:sml:09-RE-DA-CT-ED-RE-DA-CT-ED-bf",
+            "value": null
+          },
+          "IdName": {
+            "tagName": "IdName",
+            "guid": "urn:sml:09-RE-DA-CT-ED-RE-DA-CT-ED-bf",
+            "value": "EDL Zaehler (09-RE-DA-CT-ED-RE-DA-CT-ED-bf"
+          },
+          "StateDevice": {
+            "tagName": "StateDevice",
+            "guid": "urn:sml:09-RE-DA-CT-ED-RE-DA-CT-ED-bf",
+            "value": "OK"
+          }
+        }
+      }
+    ]
+  }
+}

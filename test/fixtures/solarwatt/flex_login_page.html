@@ -1,0 +1,19 @@
+<!doctype html>
+<html>
+  <head>
+    <title>SOLARWATT Manager</title>
+  </head>
+  <body>
+    <div id="kiwios-app-frame">
+      <h3 class="primary-color">Sign in</h3>
+      <p>Please enter the gateway password</p>
+      <form method="post" action="/auth/login">
+        <input type="password" name="password" /><input type="hidden" name="url" value="/" /><input
+          type="submit"
+          name="submit"
+          value="Login"
+        />
+      </form>
+    </div>
+  </body>
+</html>

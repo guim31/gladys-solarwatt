@@ -1,0 +1,9 @@
+{
+  "production": 0,
+  "feedIn": 0,
+  "feedOut": 10,
+  "householdConsumption": 955,
+  "storagePowerIn": 0,
+  "storagePowerOut": 945,
+  "batterySoc": 54.444444
+}

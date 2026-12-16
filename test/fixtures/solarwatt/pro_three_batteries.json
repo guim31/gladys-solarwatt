@@ -1,0 +1,2060 @@
+{
+  "result": {
+    "items": [
+      {
+        "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000007",
+        "deviceModel": [
+          {
+            "deviceClass": "com.kiwigrid.lib.device.Device"
+          },
+          {
+            "deviceClass": "com.kiwigrid.devices.pvplant.PVPlant"
+          }
+        ],
+        "tagValues": {
+          "IdManufacturer": {
+            "tagName": "IdManufacturer",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000007",
+            "value": "Kiwigrid"
+          },
+          "IdModelCode": {
+            "tagName": "IdModelCode",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000007",
+            "value": null
+          },
+          "IdName": {
+            "tagName": "IdName",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000007",
+            "value": "Impianto FV"
+          },
+          "PowerACOut": {
+            "tagName": "PowerACOut",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000007",
+            "value": 1490.2240000000002
+          },
+          "StateDevice": {
+            "tagName": "StateDevice",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000007",
+            "value": "OK"
+          }
+        }
+      },
+      {
+        "guid": "urn:app:profile:ERC05-000012345",
+        "deviceModel": [
+          {
+            "deviceClass": "com.kiwigrid.lib.device.Device"
+          },
+          {
+            "deviceClass": "com.kiwigrid.application.schedule.ProfileApp"
+          }
+        ],
+        "tagValues": {
+          "IdManufacturer": {
+            "tagName": "IdManufacturer",
+            "guid": "urn:app:profile:ERC05-000012345",
+            "value": null
+          },
+          "IdModelCode": {
+            "tagName": "IdModelCode",
+            "guid": "urn:app:profile:ERC05-000012345",
+            "value": null
+          },
+          "IdName": {
+            "tagName": "IdName",
+            "guid": "urn:app:profile:ERC05-000012345",
+            "value": "Profile App"
+          },
+          "StateDevice": {
+            "tagName": "StateDevice",
+            "guid": "urn:app:profile:ERC05-000012345",
+            "value": "OK"
+          }
+        }
+      },
+      {
+        "guid": "urn:simpleswitcher:ERC05-000012345",
+        "deviceModel": [
+          {
+            "deviceClass": "com.kiwigrid.lib.device.Device"
+          },
+          {
+            "deviceClass": "com.kiwigrid.devices.simpleswitcher.SimpleSwitcher"
+          }
+        ],
+        "tagValues": {
+          "IdManufacturer": {
+            "tagName": "IdManufacturer",
+            "guid": "urn:simpleswitcher:ERC05-000012345",
+            "value": null
+          },
+          "IdModelCode": {
+            "tagName": "IdModelCode",
+            "guid": "urn:simpleswitcher:ERC05-000012345",
+            "value": null
+          },
+          "IdName": {
+            "tagName": "IdName",
+            "guid": "urn:simpleswitcher:ERC05-000012345",
+            "value": "SimpleSwitcher"
+          },
+          "StateDevice": {
+            "tagName": "StateDevice",
+            "guid": "urn:simpleswitcher:ERC05-000012345",
+            "value": "OK"
+          }
+        }
+      },
+      {
+        "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000004",
+        "deviceModel": [
+          {
+            "deviceClass": "com.kiwigrid.lib.device.Device"
+          },
+          {
+            "deviceClass": "com.kiwigrid.devices.location.Location"
+          }
+        ],
+        "tagValues": {
+          "CountPersons": {
+            "tagName": "CountPersons",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000004",
+            "value": null
+          },
+          "DatePowerConsumptionForecastStart": {
+            "tagName": "DatePowerConsumptionForecastStart",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000004",
+            "value": 1648449120174
+          },
+          "DatePowerProductionForecastStart": {
+            "tagName": "DatePowerProductionForecastStart",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000004",
+            "value": 1648449000879
+          },
+          "IdDriver": {
+            "tagName": "IdDriver",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000004",
+            "value": "com.kiwigrid.devices.location/com.kiwigrid.lib.driver.virtual.VirtualDriver"
+          },
+          "IdFingerPrint": {
+            "tagName": "IdFingerPrint",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000004",
+            "value": "aaaaaaaa-bbbb-cccc-dddd-000000000004"
+          },
+          "IdFingerPrintVersion": {
+            "tagName": "IdFingerPrintVersion",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000004",
+            "value": 0
+          },
+          "IdFirmware": {
+            "tagName": "IdFirmware",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000004",
+            "value": null
+          },
+          "IdInterfaceList": {
+            "tagName": "IdInterfaceList",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000004",
+            "value": []
+          },
+          "IdLabelSet": {
+            "tagName": "IdLabelSet",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000004",
+            "value": null
+          },
+          "IdManufacturer": {
+            "tagName": "IdManufacturer",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000004",
+            "value": null
+          },
+          "IdModelCode": {
+            "tagName": "IdModelCode",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000004",
+            "value": null
+          },
+          "IdName": {
+            "tagName": "IdName",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000004",
+            "value": "Standort 1"
+          },
+          "IdSerialNumber": {
+            "tagName": "IdSerialNumber",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000004",
+            "value": null
+          },
+          "PasswordLock": {
+            "tagName": "PasswordLock",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000004",
+            "value": null
+          },
+          "PowerBuffered": {
+            "tagName": "PowerBuffered",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000004",
+            "value": 0
+          },
+          "PowerBufferedFromGrid": {
+            "tagName": "PowerBufferedFromGrid",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000004",
+            "value": 0
+          },
+          "PowerBufferedFromProducers": {
+            "tagName": "PowerBufferedFromProducers",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000004",
+            "value": 0
+          },
+          "PowerConsumed": {
+            "tagName": "PowerConsumed",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000004",
+            "value": 3334
+          },
+          "PowerConsumedFromGrid": {
+            "tagName": "PowerConsumedFromGrid",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000004",
+            "value": 0
+          },
+          "PowerConsumedFromProducers": {
+            "tagName": "PowerConsumedFromProducers",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000004",
+            "value": 2481.224
+          },
+          "PowerConsumedFromStorage": {
+            "tagName": "PowerConsumedFromStorage",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000004",
+            "value": 852.7759999999998
+          },
+          "PowerConsumptionForecastNow": {
+            "tagName": "PowerConsumptionForecastNow",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000004",
+            "value": 2299.8
+          },
+          "PowerIn": {
+            "tagName": "PowerIn",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000004",
+            "value": 0
+          },
+          "PowerOut": {
+            "tagName": "PowerOut",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000004",
+            "value": 0
+          },
+          "PowerOutFromProducers": {
+            "tagName": "PowerOutFromProducers",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000004",
+            "value": 0
+          },
+          "PowerOutFromStorage": {
+            "tagName": "PowerOutFromStorage",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000004",
+            "value": 1.1368683772161603e-13
+          },
+          "PowerProduced": {
+            "tagName": "PowerProduced",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000004",
+            "value": 2481.224
+          },
+          "PowerProductionForecastNow": {
+            "tagName": "PowerProductionForecastNow",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000004",
+            "value": 3014.17
+          },
+          "PowerReleased": {
+            "tagName": "PowerReleased",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000004",
+            "value": 852.776
+          },
+          "PowerSelfConsumed": {
+            "tagName": "PowerSelfConsumed",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000004",
+            "value": 2481.224
+          },
+          "PowerSelfSupplied": {
+            "tagName": "PowerSelfSupplied",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000004",
+            "value": 3334
+          },
+          "PriceWorkIn": {
+            "tagName": "PriceWorkIn",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000004",
+            "value": 38
+          },
+          "StateDevice": {
+            "tagName": "StateDevice",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000004",
+            "value": "ERROR"
+          },
+          "StateErrorList": {
+            "tagName": "StateErrorList",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000004",
+            "value": ["errorNoOuterProducerExist"]
+          },
+          "StateLockedIsSet": {
+            "tagName": "StateLockedIsSet",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000004",
+            "value": false
+          },
+          "StateVisibleIsSet": {
+            "tagName": "StateVisibleIsSet",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000004",
+            "value": true
+          },
+          "TimePowerConsumptionForecastGranularity": {
+            "tagName": "TimePowerConsumptionForecastGranularity",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000004",
+            "value": 900000
+          },
+          "TimePowerProductionForecastGranularity": {
+            "tagName": "TimePowerProductionForecastGranularity",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000004",
+            "value": 900000
+          },
+          "WorkBuffered": {
+            "tagName": "WorkBuffered",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000004",
+            "value": 342637.0619042938
+          },
+          "WorkBufferedFromGrid": {
+            "tagName": "WorkBufferedFromGrid",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000004",
+            "value": 3426.0528680366665
+          },
+          "WorkBufferedFromProducers": {
+            "tagName": "WorkBufferedFromProducers",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000004",
+            "value": 339211.0090362565
+          },
+          "WorkConsumed": {
+            "tagName": "WorkConsumed",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000004",
+            "value": 978077.2563316077
+          },
+          "WorkConsumedFromGrid": {
+            "tagName": "WorkConsumedFromGrid",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000004",
+            "value": 1143.5562620432531
+          },
+          "WorkConsumedFromProducers": {
+            "tagName": "WorkConsumedFromProducers",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000004",
+            "value": 655589.9383950429
+          },
+          "WorkConsumedFromStorage": {
+            "tagName": "WorkConsumedFromStorage",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000004",
+            "value": 321343.76167454466
+          },
+          "WorkIn": {
+            "tagName": "WorkIn",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000004",
+            "value": 1168.7634251943657
+          },
+          "WorkOut": {
+            "tagName": "WorkOut",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000004",
+            "value": 36.44303735421888
+          },
+          "WorkOutFromProducers": {
+            "tagName": "WorkOutFromProducers",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000004",
+            "value": 23.60045816845463
+          },
+          "WorkOutFromStorage": {
+            "tagName": "WorkOutFromStorage",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000004",
+            "value": 3256.0831291010977
+          },
+          "WorkProduced": {
+            "tagName": "WorkProduced",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000004",
+            "value": 994824.5478894478
+          },
+          "WorkReleased": {
+            "tagName": "WorkReleased",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000004",
+            "value": 324599.8448036454
+          },
+          "WorkSelfConsumed": {
+            "tagName": "WorkSelfConsumed",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000004",
+            "value": 994800.9474312791
+          },
+          "WorkSelfSupplied": {
+            "tagName": "WorkSelfSupplied",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000004",
+            "value": 976933.7000695658
+          }
+        }
+      },
+      {
+        "guid": "urn:sunspec:fronius:inverter:00000001",
+        "deviceModel": [
+          {
+            "deviceClass": "com.kiwigrid.lib.device.Device"
+          },
+          {
+            "deviceClass": "com.kiwigrid.devices.inverter.Inverter"
+          },
+          {
+            "deviceClass": "com.kiwigrid.devices.sunspec.SunSpecInverter"
+          }
+        ],
+        "tagValues": {
+          "IdManufacturer": {
+            "tagName": "IdManufacturer",
+            "guid": "urn:sunspec:fronius:inverter:00000001",
+            "value": "Fronius"
+          },
+          "IdModelCode": {
+            "tagName": "IdModelCode",
+            "guid": "urn:sunspec:fronius:inverter:00000001",
+            "value": "Symo 12.5-3-M"
+          },
+          "IdName": {
+            "tagName": "IdName",
+            "guid": "urn:sunspec:fronius:inverter:00000001",
+            "value": "Fronius Nr. 12345678"
+          },
+          "PowerACOut": {
+            "tagName": "PowerACOut",
+            "guid": "urn:sunspec:fronius:inverter:00000001",
+            "value": 2343
+          },
+          "StateDevice": {
+            "tagName": "StateDevice",
+            "guid": "urn:sunspec:fronius:inverter:00000001",
+            "value": "OK"
+          }
+        }
+      },
+      {
+        "guid": "urn:kiwigrid:gridflow:ERC05-000012345",
+        "deviceModel": [
+          {
+            "deviceClass": "com.kiwigrid.lib.device.Device"
+          },
+          {
+            "deviceClass": "com.kiwigrid.kiwiapp.gridflow.GridFlow"
+          }
+        ],
+        "tagValues": {
+          "IdManufacturer": {
+            "tagName": "IdManufacturer",
+            "guid": "urn:kiwigrid:gridflow:ERC05-000012345",
+            "value": null
+          },
+          "IdModelCode": {
+            "tagName": "IdModelCode",
+            "guid": "urn:kiwigrid:gridflow:ERC05-000012345",
+            "value": null
+          },
+          "IdName": {
+            "tagName": "IdName",
+            "guid": "urn:kiwigrid:gridflow:ERC05-000012345",
+            "value": "GridFlow"
+          },
+          "StateDevice": {
+            "tagName": "StateDevice",
+            "guid": "urn:kiwigrid:gridflow:ERC05-000012345",
+            "value": "OK"
+          }
+        }
+      },
+      {
+        "guid": "urn:sunspec:fronius:inverter:00000002",
+        "deviceModel": [
+          {
+            "deviceClass": "com.kiwigrid.lib.device.Device"
+          },
+          {
+            "deviceClass": "com.kiwigrid.devices.inverter.Inverter"
+          },
+          {
+            "deviceClass": "com.kiwigrid.devices.sunspec.SunSpecInverter"
+          }
+        ],
+        "tagValues": {
+          "IdManufacturer": {
+            "tagName": "IdManufacturer",
+            "guid": "urn:sunspec:fronius:inverter:00000002",
+            "value": "Fronius"
+          },
+          "IdModelCode": {
+            "tagName": "IdModelCode",
+            "guid": "urn:sunspec:fronius:inverter:00000002",
+            "value": "Symo 7.0-3-M"
+          },
+          "IdName": {
+            "tagName": "IdName",
+            "guid": "urn:sunspec:fronius:inverter:00000002",
+            "value": "Fronius Nr. 00000002"
+          },
+          "PowerACOut": {
+            "tagName": "PowerACOut",
+            "guid": "urn:sunspec:fronius:inverter:00000002",
+            "value": 991
+          },
+          "StateDevice": {
+            "tagName": "StateDevice",
+            "guid": "urn:sunspec:fronius:inverter:00000002",
+            "value": "OK"
+          }
+        }
+      },
+      {
+        "guid": "urn:solarwatt:myreserve:pv_eth:urn:sunspec:fronius:inverter:00000002",
+        "deviceModel": [
+          {
+            "deviceClass": "com.kiwigrid.lib.device.Device"
+          },
+          {
+            "deviceClass": "com.kiwigrid.devices.inverter.Inverter"
+          },
+          {
+            "deviceClass": "com.kiwigrid.devices.solarwatt.MyReserveInverter"
+          }
+        ],
+        "tagValues": {
+          "IdManufacturer": {
+            "tagName": "IdManufacturer",
+            "guid": "urn:solarwatt:myreserve:pv_eth:urn:sunspec:fronius:inverter:00000002",
+            "value": "SOLARWATT"
+          },
+          "IdModelCode": {
+            "tagName": "IdModelCode",
+            "guid": "urn:solarwatt:myreserve:pv_eth:urn:sunspec:fronius:inverter:00000002",
+            "value": null
+          },
+          "IdName": {
+            "tagName": "IdName",
+            "guid": "urn:solarwatt:myreserve:pv_eth:urn:sunspec:fronius:inverter:00000002",
+            "value": "MyReserve PV"
+          },
+          "PowerACOut": {
+            "tagName": "PowerACOut",
+            "guid": "urn:solarwatt:myreserve:pv_eth:urn:sunspec:fronius:inverter:00000002",
+            "value": 991
+          },
+          "StateDevice": {
+            "tagName": "StateDevice",
+            "guid": "urn:solarwatt:myreserve:pv_eth:urn:sunspec:fronius:inverter:00000002",
+            "value": "OK"
+          }
+        }
+      },
+      {
+        "guid": "urn:forecast:ERC05-000012345",
+        "deviceModel": [
+          {
+            "deviceClass": "com.kiwigrid.lib.device.Device"
+          },
+          {
+            "deviceClass": "com.solarwatt.devices.forecast.Forecast"
+          }
+        ],
+        "tagValues": {
+          "IdManufacturer": {
+            "tagName": "IdManufacturer",
+            "guid": "urn:forecast:ERC05-000012345",
+            "value": null
+          },
+          "IdModelCode": {
+            "tagName": "IdModelCode",
+            "guid": "urn:forecast:ERC05-000012345",
+            "value": null
+          },
+          "IdName": {
+            "tagName": "IdName",
+            "guid": "urn:forecast:ERC05-000012345",
+            "value": "Forecast"
+          },
+          "StateDevice": {
+            "tagName": "StateDevice",
+            "guid": "urn:forecast:ERC05-000012345",
+            "value": "OK"
+          }
+        }
+      },
+      {
+        "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000005",
+        "deviceModel": [
+          {
+            "deviceClass": "com.kiwigrid.lib.device.Device"
+          },
+          {
+            "deviceClass": "com.kiwigrid.devices.pvplant.PVPlant"
+          }
+        ],
+        "tagValues": {
+          "IdManufacturer": {
+            "tagName": "IdManufacturer",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000005",
+            "value": "Kiwigrid"
+          },
+          "IdModelCode": {
+            "tagName": "IdModelCode",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000005",
+            "value": null
+          },
+          "IdName": {
+            "tagName": "IdName",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000005",
+            "value": "Impianto FV 2"
+          },
+          "PowerACOut": {
+            "tagName": "PowerACOut",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000005",
+            "value": 991
+          },
+          "StateDevice": {
+            "tagName": "StateDevice",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000005",
+            "value": "OK"
+          }
+        }
+      },
+      {
+        "guid": "ERC05-000012345",
+        "deviceModel": [
+          {
+            "deviceClass": "com.kiwigrid.lib.device.Device"
+          },
+          {
+            "deviceClass": "com.kiwigrid.devices.em.EnergyManager"
+          }
+        ],
+        "tagValues": {
+          "Command": {
+            "tagName": "Command",
+            "guid": "ERC05-000012345",
+            "value": null
+          },
+          "DateCloudLastSeen": {
+            "tagName": "DateCloudLastSeen",
+            "guid": "ERC05-000012345",
+            "value": 1648449560395
+          },
+          "ExchangeDevice": {
+            "tagName": "ExchangeDevice",
+            "guid": "ERC05-000012345",
+            "value": null
+          },
+          "FractionCPULoadAverageLastFifteenMinutes": {
+            "tagName": "FractionCPULoadAverageLastFifteenMinutes",
+            "guid": "ERC05-000012345",
+            "value": 2.53
+          },
+          "FractionCPULoadAverageLastFiveMinutes": {
+            "tagName": "FractionCPULoadAverageLastFiveMinutes",
+            "guid": "ERC05-000012345",
+            "value": 2.22
+          },
+          "FractionCPULoadAverageLastMinute": {
+            "tagName": "FractionCPULoadAverageLastMinute",
+            "guid": "ERC05-000012345",
+            "value": 0.44
+          },
+          "FractionCPULoadKernel": {
+            "tagName": "FractionCPULoadKernel",
+            "guid": "ERC05-000012345",
+            "value": 0.047
+          },
+          "FractionCPULoadTotal": {
+            "tagName": "FractionCPULoadTotal",
+            "guid": "ERC05-000012345",
+            "value": 0.27
+          },
+          "FractionCPULoadUser": {
+            "tagName": "FractionCPULoadUser",
+            "guid": "ERC05-000012345",
+            "value": 0.22
+          },
+          "IdBootLoaderVersion": {
+            "tagName": "IdBootLoaderVersion",
+            "guid": "ERC05-000012345",
+            "value": "g301ff18"
+          },
+          "IdDriver": {
+            "tagName": "IdDriver",
+            "guid": "ERC05-000012345",
+            "value": "com.kiwigrid.core/com.kiwigrid.lib.ddk.driver.StaticDeviceDriver"
+          },
+          "IdDriverList": {
+            "tagName": "IdDriverList",
+            "guid": "ERC05-000012345",
+            "value": null
+          },
+          "IdFingerPrint": {
+            "tagName": "IdFingerPrint",
+            "guid": "ERC05-000012345",
+            "value": "ERC05-000012345"
+          },
+          "IdFingerPrintVersion": {
+            "tagName": "IdFingerPrintVersion",
+            "guid": "ERC05-000012345",
+            "value": 0
+          },
+          "IdFirmware": {
+            "tagName": "IdFirmware",
+            "guid": "ERC05-000012345",
+            "value": "7.32.1.0"
+          },
+          "IdInterfaceList": {
+            "tagName": "IdInterfaceList",
+            "guid": "ERC05-000012345",
+            "value": []
+          },
+          "IdLabelSet": {
+            "tagName": "IdLabelSet",
+            "guid": "ERC05-000012345",
+            "value": null
+          },
+          "IdManufacturer": {
+            "tagName": "IdManufacturer",
+            "guid": "ERC05-000012345",
+            "value": null
+          },
+          "IdModelCode": {
+            "tagName": "IdModelCode",
+            "guid": "ERC05-000012345",
+            "value": "ERC05"
+          },
+          "IdName": {
+            "tagName": "IdName",
+            "guid": "ERC05-000012345",
+            "value": "ERC05-000012345"
+          },
+          "IdSerialNumber": {
+            "tagName": "IdSerialNumber",
+            "guid": "ERC05-000012345",
+            "value": "ERC05-000012345"
+          },
+          "IdSystemImageVersion": {
+            "tagName": "IdSystemImageVersion",
+            "guid": "ERC05-000012345",
+            "value": 72101000
+          },
+          "IdTimezone": {
+            "tagName": "IdTimezone",
+            "guid": "ERC05-000012345",
+            "value": "Europe/Berlin"
+          },
+          "PasswordLock": {
+            "tagName": "PasswordLock",
+            "guid": "ERC05-000012345",
+            "value": null
+          },
+          "StateAction": {
+            "tagName": "StateAction",
+            "guid": "ERC05-000012345",
+            "value": {
+              "progress": -1
+            }
+          },
+          "StateDevice": {
+            "tagName": "StateDevice",
+            "guid": "ERC05-000012345",
+            "value": "OK"
+          },
+          "StateErrorList": {
+            "tagName": "StateErrorList",
+            "guid": "ERC05-000012345",
+            "value": []
+          },
+          "StateLockedIsSet": {
+            "tagName": "StateLockedIsSet",
+            "guid": "ERC05-000012345",
+            "value": false
+          },
+          "StateVisibleIsSet": {
+            "tagName": "StateVisibleIsSet",
+            "guid": "ERC05-000012345",
+            "value": false
+          },
+          "TimeSinceStart": {
+            "tagName": "TimeSinceStart",
+            "guid": "ERC05-000012345",
+            "value": 1011353323
+          }
+        }
+      },
+      {
+        "guid": "urn:solarwatt:myreserve:pv_eth:urn:sunspec:fronius:inverter:00000001",
+        "deviceModel": [
+          {
+            "deviceClass": "com.kiwigrid.lib.device.Device"
+          },
+          {
+            "deviceClass": "com.kiwigrid.devices.inverter.Inverter"
+          },
+          {
+            "deviceClass": "com.kiwigrid.devices.solarwatt.MyReserveInverter"
+          }
+        ],
+        "tagValues": {
+          "IdManufacturer": {
+            "tagName": "IdManufacturer",
+            "guid": "urn:solarwatt:myreserve:pv_eth:urn:sunspec:fronius:inverter:00000001",
+            "value": "SOLARWATT"
+          },
+          "IdModelCode": {
+            "tagName": "IdModelCode",
+            "guid": "urn:solarwatt:myreserve:pv_eth:urn:sunspec:fronius:inverter:00000001",
+            "value": null
+          },
+          "IdName": {
+            "tagName": "IdName",
+            "guid": "urn:solarwatt:myreserve:pv_eth:urn:sunspec:fronius:inverter:00000001",
+            "value": "MyReserve PV"
+          },
+          "PowerACOut": {
+            "tagName": "PowerACOut",
+            "guid": "urn:solarwatt:myreserve:pv_eth:urn:sunspec:fronius:inverter:00000001",
+            "value": 1490.2240000000002
+          },
+          "StateDevice": {
+            "tagName": "StateDevice",
+            "guid": "urn:solarwatt:myreserve:pv_eth:urn:sunspec:fronius:inverter:00000001",
+            "value": "OK"
+          }
+        }
+      },
+      {
+        "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000002",
+        "deviceModel": [
+          {
+            "deviceClass": "com.kiwigrid.lib.device.Device"
+          },
+          {
+            "deviceClass": "com.kiwigrid.devices.inverter.Inverter"
+          },
+          {
+            "deviceClass": "com.kiwigrid.devices.batteryconverter.BatteryConverter"
+          },
+          {
+            "deviceClass": "com.kiwigrid.devices.solarwatt.MyReserve"
+          }
+        ],
+        "tagValues": {
+          "ACPower": {
+            "tagName": "ACPower",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000002",
+            "value": null
+          },
+          "AvailableModes": {
+            "tagName": "AvailableModes",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000002",
+            "value": []
+          },
+          "BackupStateOfCharge": {
+            "tagName": "BackupStateOfCharge",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000002",
+            "value": null
+          },
+          "CountBatteryContactor": {
+            "tagName": "CountBatteryContactor",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000002",
+            "value": null
+          },
+          "CountBatteryModules": {
+            "tagName": "CountBatteryModules",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000002",
+            "value": 5
+          },
+          "CurrentBatteryIn": {
+            "tagName": "CurrentBatteryIn",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000002",
+            "value": 1.46
+          },
+          "CurrentBatteryOut": {
+            "tagName": "CurrentBatteryOut",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000002",
+            "value": 0
+          },
+          "CurrentGRMIn": {
+            "tagName": "CurrentGRMIn",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000002",
+            "value": null
+          },
+          "CurrentGRMOut": {
+            "tagName": "CurrentGRMOut",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000002",
+            "value": null
+          },
+          "CurrentStringDCIn": {
+            "tagName": "CurrentStringDCIn",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000002",
+            "value": 2.14
+          },
+          "FactorForecast": {
+            "tagName": "FactorForecast",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000002",
+            "value": 1.6
+          },
+          "FactorForecastCAN": {
+            "tagName": "FactorForecastCAN",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000002",
+            "value": null
+          },
+          "IdDriver": {
+            "tagName": "IdDriver",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000002",
+            "value": "com.kiwigrid.devices.solarwatt/.driver.MyReserveDriverService"
+          },
+          "IdFingerPrint": {
+            "tagName": "IdFingerPrint",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000002",
+            "value": "urn:solarwatt:myreserve:bc:bbbbbbbbbbbb"
+          },
+          "IdFingerPrintVersion": {
+            "tagName": "IdFingerPrintVersion",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000002",
+            "value": 0
+          },
+          "IdFirmware": {
+            "tagName": "IdFirmware",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000002",
+            "value": "HW: 4 SW: 7 C: 0 PV: 0 PVM:  SU:  SD:  BL: 5.12"
+          },
+          "IdFirmwareGRM": {
+            "tagName": "IdFirmwareGRM",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000002",
+            "value": null
+          },
+          "IdInterfaceList": {
+            "tagName": "IdInterfaceList",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000002",
+            "value": ["emi://energymanager-rail/eth/0"]
+          },
+          "IdIpAddress": {
+            "tagName": "IdIpAddress",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000002",
+            "value": "192.0.2.2"
+          },
+          "IdLabelSet": {
+            "tagName": "IdLabelSet",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000002",
+            "value": null
+          },
+          "IdManufacturer": {
+            "tagName": "IdManufacturer",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000002",
+            "value": "SOLARWATT"
+          },
+          "IdModelCode": {
+            "tagName": "IdModelCode",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000002",
+            "value": null
+          },
+          "IdMyReserveSetupRole": {
+            "tagName": "IdMyReserveSetupRole",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000002",
+            "value": "STANDALONE"
+          },
+          "IdName": {
+            "tagName": "IdName",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000002",
+            "value": "3 MyReserve bbbbbbbbbbbb"
+          },
+          "IdSerialNumber": {
+            "tagName": "IdSerialNumber",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000002",
+            "value": "bbbbbbbbbbbb"
+          },
+          "IdSerialNumberGRM": {
+            "tagName": "IdSerialNumberGRM",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000002",
+            "value": null
+          },
+          "MapInstallationDetails": {
+            "tagName": "MapInstallationDetails",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000002",
+            "value": null
+          },
+          "ModeConverter": {
+            "tagName": "ModeConverter",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000002",
+            "value": "CHARGING"
+          },
+          "PasswordLock": {
+            "tagName": "PasswordLock",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000002",
+            "value": null
+          },
+          "PowerACIn": {
+            "tagName": "PowerACIn",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000002",
+            "value": 0
+          },
+          "PowerACInLimit": {
+            "tagName": "PowerACInLimit",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000002",
+            "value": null
+          },
+          "PowerACInMax": {
+            "tagName": "PowerACInMax",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000002",
+            "value": null
+          },
+          "PowerACOut": {
+            "tagName": "PowerACOut",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000002",
+            "value": 481.59999999999997
+          },
+          "PowerACOutLimit": {
+            "tagName": "PowerACOutLimit",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000002",
+            "value": null
+          },
+          "PowerACOutMax": {
+            "tagName": "PowerACOutMax",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000002",
+            "value": null
+          },
+          "PowerInstalledPeak": {
+            "tagName": "PowerInstalledPeak",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000002",
+            "value": null
+          },
+          "PowerStringDCIn": {
+            "tagName": "PowerStringDCIn",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000002",
+            "value": null
+          },
+          "PowerYieldSum": {
+            "tagName": "PowerYieldSum",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000002",
+            "value": null
+          },
+          "ResistanceBatteryMax": {
+            "tagName": "ResistanceBatteryMax",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000002",
+            "value": null
+          },
+          "ResistanceBatteryMean": {
+            "tagName": "ResistanceBatteryMean",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000002",
+            "value": null
+          },
+          "ResistanceBatteryMin": {
+            "tagName": "ResistanceBatteryMin",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000002",
+            "value": null
+          },
+          "ResistanceBatteryString": {
+            "tagName": "ResistanceBatteryString",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000002",
+            "value": null
+          },
+          "StateDevice": {
+            "tagName": "StateDevice",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000002",
+            "value": "OK"
+          },
+          "StateEqualizingChargeRequiredIsSet": {
+            "tagName": "StateEqualizingChargeRequiredIsSet",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000002",
+            "value": null
+          },
+          "StateErrorList": {
+            "tagName": "StateErrorList",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000002",
+            "value": []
+          },
+          "StateLockedIsSet": {
+            "tagName": "StateLockedIsSet",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000002",
+            "value": false
+          },
+          "StateOfCharge": {
+            "tagName": "StateOfCharge",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000002",
+            "value": 51
+          },
+          "StateOfChargeMinimum": {
+            "tagName": "StateOfChargeMinimum",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000002",
+            "value": null
+          },
+          "StateOfChargeMinimumLimit": {
+            "tagName": "StateOfChargeMinimumLimit",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000002",
+            "value": null
+          },
+          "StateOfChargeReactivateDischarging": {
+            "tagName": "StateOfChargeReactivateDischarging",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000002",
+            "value": null
+          },
+          "StateOfChargeShutDownLimit": {
+            "tagName": "StateOfChargeShutDownLimit",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000002",
+            "value": null
+          },
+          "StateOfHealth": {
+            "tagName": "StateOfHealth",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000002",
+            "value": null
+          },
+          "StatePDG": {
+            "tagName": "StatePDG",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000002",
+            "value": "ok"
+          },
+          "StateVisibleIsSet": {
+            "tagName": "StateVisibleIsSet",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000002",
+            "value": true
+          },
+          "TemperatureBattery": {
+            "tagName": "TemperatureBattery",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000002",
+            "value": null
+          },
+          "TemperatureBatteryCellMax": {
+            "tagName": "TemperatureBatteryCellMax",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000002",
+            "value": null
+          },
+          "TemperatureBatteryCellMin": {
+            "tagName": "TemperatureBatteryCellMin",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000002",
+            "value": null
+          },
+          "TemperatureBatteryMax": {
+            "tagName": "TemperatureBatteryMax",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000002",
+            "value": null
+          },
+          "TemperatureBatteryMin": {
+            "tagName": "TemperatureBatteryMin",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000002",
+            "value": null
+          },
+          "TemperatureGRM": {
+            "tagName": "TemperatureGRM",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000002",
+            "value": null
+          },
+          "TimeEqualizingChargeRemaining": {
+            "tagName": "TimeEqualizingChargeRemaining",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000002",
+            "value": null
+          },
+          "UpTimePDG": {
+            "tagName": "UpTimePDG",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000002",
+            "value": 994286000
+          },
+          "VoltageBatteryCellMax": {
+            "tagName": "VoltageBatteryCellMax",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000002",
+            "value": null
+          },
+          "VoltageBatteryCellMean": {
+            "tagName": "VoltageBatteryCellMean",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000002",
+            "value": null
+          },
+          "VoltageBatteryCellMin": {
+            "tagName": "VoltageBatteryCellMin",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000002",
+            "value": null
+          },
+          "VoltageBatteryString": {
+            "tagName": "VoltageBatteryString",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000002",
+            "value": 224.3
+          },
+          "VoltageGRMIn": {
+            "tagName": "VoltageGRMIn",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000002",
+            "value": 529.5
+          },
+          "VoltageGRMOut": {
+            "tagName": "VoltageGRMOut",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000002",
+            "value": null
+          },
+          "WorkACIn": {
+            "tagName": "WorkACIn",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000002",
+            "value": 135948.58624138884
+          },
+          "WorkACOut": {
+            "tagName": "WorkACOut",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000002",
+            "value": 127860.89102430471
+          },
+          "WorkCapacity": {
+            "tagName": "WorkCapacity",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000002",
+            "value": null
+          },
+          "WorkCharge": {
+            "tagName": "WorkCharge",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000002",
+            "value": null
+          }
+        }
+      },
+      {
+        "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000006",
+        "deviceModel": [
+          {
+            "deviceClass": "com.kiwigrid.lib.device.Device"
+          },
+          {
+            "deviceClass": "com.kiwigrid.devices.powermeter.PowerMeter"
+          },
+          {
+            "deviceClass": "com.kiwigrid.devices.solarwatt.MyReservePowermeter"
+          }
+        ],
+        "tagValues": {
+          "IdManufacturer": {
+            "tagName": "IdManufacturer",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000006",
+            "value": "SOLARWATT"
+          },
+          "IdModelCode": {
+            "tagName": "IdModelCode",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000006",
+            "value": null
+          },
+          "IdName": {
+            "tagName": "IdName",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000006",
+            "value": "MyReserve ACS"
+          },
+          "StateDevice": {
+            "tagName": "StateDevice",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000006",
+            "value": "OK"
+          }
+        }
+      },
+      {
+        "guid": "urn:solarwatt:sem:ERC05-000012345",
+        "deviceModel": [
+          {
+            "deviceClass": "com.kiwigrid.lib.device.Device"
+          },
+          {
+            "deviceClass": "com.solarwatt.devices.sem.SmartEnergyManagement"
+          }
+        ],
+        "tagValues": {
+          "IdManufacturer": {
+            "tagName": "IdManufacturer",
+            "guid": "urn:solarwatt:sem:ERC05-000012345",
+            "value": null
+          },
+          "IdModelCode": {
+            "tagName": "IdModelCode",
+            "guid": "urn:solarwatt:sem:ERC05-000012345",
+            "value": null
+          },
+          "IdName": {
+            "tagName": "IdName",
+            "guid": "urn:solarwatt:sem:ERC05-000012345",
+            "value": "SEM"
+          },
+          "StateDevice": {
+            "tagName": "StateDevice",
+            "guid": "urn:solarwatt:sem:ERC05-000012345",
+            "value": "OK"
+          }
+        }
+      },
+      {
+        "guid": "urn:app:schedule:ERC05-000012345",
+        "deviceModel": [
+          {
+            "deviceClass": "com.kiwigrid.lib.device.Device"
+          },
+          {
+            "deviceClass": "com.kiwigrid.application.schedule.ScheduleApp"
+          }
+        ],
+        "tagValues": {
+          "IdManufacturer": {
+            "tagName": "IdManufacturer",
+            "guid": "urn:app:schedule:ERC05-000012345",
+            "value": null
+          },
+          "IdModelCode": {
+            "tagName": "IdModelCode",
+            "guid": "urn:app:schedule:ERC05-000012345",
+            "value": null
+          },
+          "IdName": {
+            "tagName": "IdName",
+            "guid": "urn:app:schedule:ERC05-000012345",
+            "value": "Schedule App"
+          },
+          "StateDevice": {
+            "tagName": "StateDevice",
+            "guid": "urn:app:schedule:ERC05-000012345",
+            "value": "OK"
+          }
+        }
+      },
+      {
+        "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000003",
+        "deviceModel": [
+          {
+            "deviceClass": "com.kiwigrid.lib.device.Device"
+          },
+          {
+            "deviceClass": "com.kiwigrid.devices.inverter.Inverter"
+          },
+          {
+            "deviceClass": "com.kiwigrid.devices.batteryconverter.BatteryConverter"
+          },
+          {
+            "deviceClass": "com.kiwigrid.devices.solarwatt.MyReserve"
+          }
+        ],
+        "tagValues": {
+          "ACPower": {
+            "tagName": "ACPower",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000003",
+            "value": null
+          },
+          "AvailableModes": {
+            "tagName": "AvailableModes",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000003",
+            "value": []
+          },
+          "BackupStateOfCharge": {
+            "tagName": "BackupStateOfCharge",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000003",
+            "value": null
+          },
+          "CountBatteryContactor": {
+            "tagName": "CountBatteryContactor",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000003",
+            "value": null
+          },
+          "CountBatteryModules": {
+            "tagName": "CountBatteryModules",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000003",
+            "value": 5
+          },
+          "CurrentBatteryIn": {
+            "tagName": "CurrentBatteryIn",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000003",
+            "value": 0
+          },
+          "CurrentBatteryOut": {
+            "tagName": "CurrentBatteryOut",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000003",
+            "value": 0.01
+          },
+          "CurrentGRMIn": {
+            "tagName": "CurrentGRMIn",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000003",
+            "value": null
+          },
+          "CurrentGRMOut": {
+            "tagName": "CurrentGRMOut",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000003",
+            "value": null
+          },
+          "CurrentStringDCIn": {
+            "tagName": "CurrentStringDCIn",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000003",
+            "value": 1.06
+          },
+          "FactorForecast": {
+            "tagName": "FactorForecast",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000003",
+            "value": 1.6
+          },
+          "FactorForecastCAN": {
+            "tagName": "FactorForecastCAN",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000003",
+            "value": null
+          },
+          "IdDriver": {
+            "tagName": "IdDriver",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000003",
+            "value": "com.kiwigrid.devices.solarwatt/.driver.MyReserveDriverService"
+          },
+          "IdFingerPrint": {
+            "tagName": "IdFingerPrint",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000003",
+            "value": "urn:solarwatt:myreserve:bc:33333333333"
+          },
+          "IdFingerPrintVersion": {
+            "tagName": "IdFingerPrintVersion",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000003",
+            "value": 0
+          },
+          "IdFirmware": {
+            "tagName": "IdFirmware",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000003",
+            "value": "HW: 4 SW: 7 C: 0 PV: 0 PVM:  SU:  SD:  BL: 5.12"
+          },
+          "IdFirmwareGRM": {
+            "tagName": "IdFirmwareGRM",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000003",
+            "value": null
+          },
+          "IdInterfaceList": {
+            "tagName": "IdInterfaceList",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000003",
+            "value": ["emi://energymanager-rail/eth/0"]
+          },
+          "IdIpAddress": {
+            "tagName": "IdIpAddress",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000003",
+            "value": "192.0.2.3"
+          },
+          "IdLabelSet": {
+            "tagName": "IdLabelSet",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000003",
+            "value": null
+          },
+          "IdManufacturer": {
+            "tagName": "IdManufacturer",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000003",
+            "value": "SOLARWATT"
+          },
+          "IdModelCode": {
+            "tagName": "IdModelCode",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000003",
+            "value": null
+          },
+          "IdMyReserveSetupRole": {
+            "tagName": "IdMyReserveSetupRole",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000003",
+            "value": "STANDALONE"
+          },
+          "IdName": {
+            "tagName": "IdName",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000003",
+            "value": "1 MyReserve 33333333333"
+          },
+          "IdSerialNumber": {
+            "tagName": "IdSerialNumber",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000003",
+            "value": "33333333333"
+          },
+          "IdSerialNumberGRM": {
+            "tagName": "IdSerialNumberGRM",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000003",
+            "value": null
+          },
+          "MapInstallationDetails": {
+            "tagName": "MapInstallationDetails",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000003",
+            "value": null
+          },
+          "ModeConverter": {
+            "tagName": "ModeConverter",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000003",
+            "value": "OFF"
+          },
+          "PasswordLock": {
+            "tagName": "PasswordLock",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000003",
+            "value": null
+          },
+          "PowerACIn": {
+            "tagName": "PowerACIn",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000003",
+            "value": 0
+          },
+          "PowerACInLimit": {
+            "tagName": "PowerACInLimit",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000003",
+            "value": null
+          },
+          "PowerACInMax": {
+            "tagName": "PowerACInMax",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000003",
+            "value": null
+          },
+          "PowerACOut": {
+            "tagName": "PowerACOut",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000003",
+            "value": 371.176
+          },
+          "PowerACOutLimit": {
+            "tagName": "PowerACOutLimit",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000003",
+            "value": null
+          },
+          "PowerACOutMax": {
+            "tagName": "PowerACOutMax",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000003",
+            "value": null
+          },
+          "PowerInstalledPeak": {
+            "tagName": "PowerInstalledPeak",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000003",
+            "value": null
+          },
+          "PowerStringDCIn": {
+            "tagName": "PowerStringDCIn",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000003",
+            "value": null
+          },
+          "PowerYieldSum": {
+            "tagName": "PowerYieldSum",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000003",
+            "value": null
+          },
+          "ResistanceBatteryMax": {
+            "tagName": "ResistanceBatteryMax",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000003",
+            "value": null
+          },
+          "ResistanceBatteryMean": {
+            "tagName": "ResistanceBatteryMean",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000003",
+            "value": null
+          },
+          "ResistanceBatteryMin": {
+            "tagName": "ResistanceBatteryMin",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000003",
+            "value": null
+          },
+          "ResistanceBatteryString": {
+            "tagName": "ResistanceBatteryString",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000003",
+            "value": null
+          },
+          "StateDevice": {
+            "tagName": "StateDevice",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000003",
+            "value": "OK"
+          },
+          "StateEqualizingChargeRequiredIsSet": {
+            "tagName": "StateEqualizingChargeRequiredIsSet",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000003",
+            "value": null
+          },
+          "StateErrorList": {
+            "tagName": "StateErrorList",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000003",
+            "value": []
+          },
+          "StateLockedIsSet": {
+            "tagName": "StateLockedIsSet",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000003",
+            "value": false
+          },
+          "StateOfCharge": {
+            "tagName": "StateOfCharge",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000003",
+            "value": 24
+          },
+          "StateOfChargeMinimum": {
+            "tagName": "StateOfChargeMinimum",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000003",
+            "value": null
+          },
+          "StateOfChargeMinimumLimit": {
+            "tagName": "StateOfChargeMinimumLimit",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000003",
+            "value": null
+          },
+          "StateOfChargeReactivateDischarging": {
+            "tagName": "StateOfChargeReactivateDischarging",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000003",
+            "value": null
+          },
+          "StateOfChargeShutDownLimit": {
+            "tagName": "StateOfChargeShutDownLimit",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000003",
+            "value": null
+          },
+          "StateOfHealth": {
+            "tagName": "StateOfHealth",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000003",
+            "value": null
+          },
+          "StatePDG": {
+            "tagName": "StatePDG",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000003",
+            "value": "ok"
+          },
+          "StateVisibleIsSet": {
+            "tagName": "StateVisibleIsSet",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000003",
+            "value": true
+          },
+          "TemperatureBattery": {
+            "tagName": "TemperatureBattery",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000003",
+            "value": null
+          },
+          "TemperatureBatteryCellMax": {
+            "tagName": "TemperatureBatteryCellMax",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000003",
+            "value": null
+          },
+          "TemperatureBatteryCellMin": {
+            "tagName": "TemperatureBatteryCellMin",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000003",
+            "value": null
+          },
+          "TemperatureBatteryMax": {
+            "tagName": "TemperatureBatteryMax",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000003",
+            "value": null
+          },
+          "TemperatureBatteryMin": {
+            "tagName": "TemperatureBatteryMin",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000003",
+            "value": null
+          },
+          "TemperatureGRM": {
+            "tagName": "TemperatureGRM",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000003",
+            "value": null
+          },
+          "TimeEqualizingChargeRemaining": {
+            "tagName": "TimeEqualizingChargeRemaining",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000003",
+            "value": null
+          },
+          "UpTimePDG": {
+            "tagName": "UpTimePDG",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000003",
+            "value": 994210000
+          },
+          "VoltageBatteryCellMax": {
+            "tagName": "VoltageBatteryCellMax",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000003",
+            "value": null
+          },
+          "VoltageBatteryCellMean": {
+            "tagName": "VoltageBatteryCellMean",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000003",
+            "value": null
+          },
+          "VoltageBatteryCellMin": {
+            "tagName": "VoltageBatteryCellMin",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000003",
+            "value": null
+          },
+          "VoltageBatteryString": {
+            "tagName": "VoltageBatteryString",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000003",
+            "value": 216
+          },
+          "VoltageGRMIn": {
+            "tagName": "VoltageGRMIn",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000003",
+            "value": 631
+          },
+          "VoltageGRMOut": {
+            "tagName": "VoltageGRMOut",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000003",
+            "value": null
+          },
+          "WorkACIn": {
+            "tagName": "WorkACIn",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000003",
+            "value": 129879.73267930634
+          },
+          "WorkACOut": {
+            "tagName": "WorkACOut",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000003",
+            "value": 124903.30850069378
+          },
+          "WorkCapacity": {
+            "tagName": "WorkCapacity",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000003",
+            "value": null
+          },
+          "WorkCharge": {
+            "tagName": "WorkCharge",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000003",
+            "value": null
+          }
+        }
+      },
+      {
+        "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000001",
+        "deviceModel": [
+          {
+            "deviceClass": "com.kiwigrid.lib.device.Device"
+          },
+          {
+            "deviceClass": "com.kiwigrid.devices.inverter.Inverter"
+          },
+          {
+            "deviceClass": "com.kiwigrid.devices.batteryconverter.BatteryConverter"
+          },
+          {
+            "deviceClass": "com.kiwigrid.devices.solarwatt.MyReserve"
+          }
+        ],
+        "tagValues": {
+          "ACPower": {
+            "tagName": "ACPower",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000001",
+            "value": null
+          },
+          "AvailableModes": {
+            "tagName": "AvailableModes",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000001",
+            "value": []
+          },
+          "BackupStateOfCharge": {
+            "tagName": "BackupStateOfCharge",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000001",
+            "value": null
+          },
+          "CountBatteryContactor": {
+            "tagName": "CountBatteryContactor",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000001",
+            "value": null
+          },
+          "CountBatteryModules": {
+            "tagName": "CountBatteryModules",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000001",
+            "value": 5
+          },
+          "CurrentBatteryIn": {
+            "tagName": "CurrentBatteryIn",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000001",
+            "value": 0.01
+          },
+          "CurrentBatteryOut": {
+            "tagName": "CurrentBatteryOut",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000001",
+            "value": 0
+          },
+          "CurrentGRMIn": {
+            "tagName": "CurrentGRMIn",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000001",
+            "value": null
+          },
+          "CurrentGRMOut": {
+            "tagName": "CurrentGRMOut",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000001",
+            "value": null
+          },
+          "CurrentStringDCIn": {
+            "tagName": "CurrentStringDCIn",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000001",
+            "value": 1.47
+          },
+          "FactorForecast": {
+            "tagName": "FactorForecast",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000001",
+            "value": 1.6
+          },
+          "FactorForecastCAN": {
+            "tagName": "FactorForecastCAN",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000001",
+            "value": null
+          },
+          "IdDriver": {
+            "tagName": "IdDriver",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000001",
+            "value": "com.kiwigrid.devices.solarwatt/.driver.MyReserveDriverService"
+          },
+          "IdFingerPrint": {
+            "tagName": "IdFingerPrint",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000001",
+            "value": "urn:solarwatt:myreserve:bc:11111111111"
+          },
+          "IdFingerPrintVersion": {
+            "tagName": "IdFingerPrintVersion",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000001",
+            "value": 0
+          },
+          "IdFirmware": {
+            "tagName": "IdFirmware",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000001",
+            "value": "HW: 4 SW: 7 C: 0 PV: 0 PVM:  SU:  SD:  BL: 5.12"
+          },
+          "IdFirmwareGRM": {
+            "tagName": "IdFirmwareGRM",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000001",
+            "value": null
+          },
+          "IdInterfaceList": {
+            "tagName": "IdInterfaceList",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000001",
+            "value": ["emi://energymanager-rail/eth/0"]
+          },
+          "IdIpAddress": {
+            "tagName": "IdIpAddress",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000001",
+            "value": "192.0.2.4"
+          },
+          "IdLabelSet": {
+            "tagName": "IdLabelSet",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000001",
+            "value": null
+          },
+          "IdManufacturer": {
+            "tagName": "IdManufacturer",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000001",
+            "value": "SOLARWATT"
+          },
+          "IdModelCode": {
+            "tagName": "IdModelCode",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000001",
+            "value": null
+          },
+          "IdMyReserveSetupRole": {
+            "tagName": "IdMyReserveSetupRole",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000001",
+            "value": "STANDALONE"
+          },
+          "IdName": {
+            "tagName": "IdName",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000001",
+            "value": "2 MyReserve 11111111111"
+          },
+          "IdSerialNumber": {
+            "tagName": "IdSerialNumber",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000001",
+            "value": "11111111111"
+          },
+          "IdSerialNumberGRM": {
+            "tagName": "IdSerialNumberGRM",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000001",
+            "value": null
+          },
+          "MapInstallationDetails": {
+            "tagName": "MapInstallationDetails",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000001",
+            "value": null
+          },
+          "ModeConverter": {
+            "tagName": "ModeConverter",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000001",
+            "value": "OFF"
+          },
+          "PasswordLock": {
+            "tagName": "PasswordLock",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000001",
+            "value": null
+          },
+          "PowerACIn": {
+            "tagName": "PowerACIn",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000001",
+            "value": 0
+          },
+          "PowerACInLimit": {
+            "tagName": "PowerACInLimit",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000001",
+            "value": null
+          },
+          "PowerACInMax": {
+            "tagName": "PowerACInMax",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000001",
+            "value": null
+          },
+          "PowerACOut": {
+            "tagName": "PowerACOut",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000001",
+            "value": 0
+          },
+          "PowerACOutLimit": {
+            "tagName": "PowerACOutLimit",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000001",
+            "value": null
+          },
+          "PowerACOutMax": {
+            "tagName": "PowerACOutMax",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000001",
+            "value": null
+          },
+          "PowerInstalledPeak": {
+            "tagName": "PowerInstalledPeak",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000001",
+            "value": null
+          },
+          "PowerStringDCIn": {
+            "tagName": "PowerStringDCIn",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000001",
+            "value": null
+          },
+          "PowerYieldSum": {
+            "tagName": "PowerYieldSum",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000001",
+            "value": null
+          },
+          "ResistanceBatteryMax": {
+            "tagName": "ResistanceBatteryMax",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000001",
+            "value": null
+          },
+          "ResistanceBatteryMean": {
+            "tagName": "ResistanceBatteryMean",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000001",
+            "value": null
+          },
+          "ResistanceBatteryMin": {
+            "tagName": "ResistanceBatteryMin",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000001",
+            "value": null
+          },
+          "ResistanceBatteryString": {
+            "tagName": "ResistanceBatteryString",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000001",
+            "value": null
+          },
+          "StateDevice": {
+            "tagName": "StateDevice",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000001",
+            "value": "OK"
+          },
+          "StateEqualizingChargeRequiredIsSet": {
+            "tagName": "StateEqualizingChargeRequiredIsSet",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000001",
+            "value": null
+          },
+          "StateErrorList": {
+            "tagName": "StateErrorList",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000001",
+            "value": []
+          },
+          "StateLockedIsSet": {
+            "tagName": "StateLockedIsSet",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000001",
+            "value": false
+          },
+          "StateOfCharge": {
+            "tagName": "StateOfCharge",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000001",
+            "value": 28
+          },
+          "StateOfChargeMinimum": {
+            "tagName": "StateOfChargeMinimum",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000001",
+            "value": null
+          },
+          "StateOfChargeMinimumLimit": {
+            "tagName": "StateOfChargeMinimumLimit",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000001",
+            "value": null
+          },
+          "StateOfChargeReactivateDischarging": {
+            "tagName": "StateOfChargeReactivateDischarging",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000001",
+            "value": null
+          },
+          "StateOfChargeShutDownLimit": {
+            "tagName": "StateOfChargeShutDownLimit",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000001",
+            "value": null
+          },
+          "StateOfHealth": {
+            "tagName": "StateOfHealth",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000001",
+            "value": null
+          },
+          "StatePDG": {
+            "tagName": "StatePDG",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000001",
+            "value": "ok"
+          },
+          "StateVisibleIsSet": {
+            "tagName": "StateVisibleIsSet",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000001",
+            "value": true
+          },
+          "TemperatureBattery": {
+            "tagName": "TemperatureBattery",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000001",
+            "value": null
+          },
+          "TemperatureBatteryCellMax": {
+            "tagName": "TemperatureBatteryCellMax",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000001",
+            "value": null
+          },
+          "TemperatureBatteryCellMin": {
+            "tagName": "TemperatureBatteryCellMin",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000001",
+            "value": null
+          },
+          "TemperatureBatteryMax": {
+            "tagName": "TemperatureBatteryMax",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000001",
+            "value": null
+          },
+          "TemperatureBatteryMin": {
+            "tagName": "TemperatureBatteryMin",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000001",
+            "value": null
+          },
+          "TemperatureGRM": {
+            "tagName": "TemperatureGRM",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000001",
+            "value": null
+          },
+          "TimeEqualizingChargeRemaining": {
+            "tagName": "TimeEqualizingChargeRemaining",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000001",
+            "value": null
+          },
+          "UpTimePDG": {
+            "tagName": "UpTimePDG",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000001",
+            "value": 993713000
+          },
+          "VoltageBatteryCellMax": {
+            "tagName": "VoltageBatteryCellMax",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000001",
+            "value": null
+          },
+          "VoltageBatteryCellMean": {
+            "tagName": "VoltageBatteryCellMean",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000001",
+            "value": null
+          },
+          "VoltageBatteryCellMin": {
+            "tagName": "VoltageBatteryCellMin",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000001",
+            "value": null
+          },
+          "VoltageBatteryString": {
+            "tagName": "VoltageBatteryString",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000001",
+            "value": 218.1
+          },
+          "VoltageGRMIn": {
+            "tagName": "VoltageGRMIn",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000001",
+            "value": 596.1
+          },
+          "VoltageGRMOut": {
+            "tagName": "VoltageGRMOut",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000001",
+            "value": null
+          },
+          "WorkACIn": {
+            "tagName": "WorkACIn",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000001",
+            "value": 76935.05782958351
+          },
+          "WorkACOut": {
+            "tagName": "WorkACOut",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000001",
+            "value": 71837.17347263735
+          },
+          "WorkCapacity": {
+            "tagName": "WorkCapacity",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000001",
+            "value": null
+          },
+          "WorkCharge": {
+            "tagName": "WorkCharge",
+            "guid": "aaaaaaaa-bbbb-cccc-dddd-000000000001",
+            "value": null
+          }
+        }
+      }
+    ]
+  }
+}
