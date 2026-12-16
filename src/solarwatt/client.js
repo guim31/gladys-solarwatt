@@ -167,6 +167,9 @@ export function createClient({
   const cookies = new Map();
   let loggedInAt = null;
   let authFailure = null; // { at, error }
+  // Logins "accepted" that still give no data, in a row: a firmware that sets
+  // a cookie even on a refused password must not be retried at every cycle.
+  let emptyLogins = 0;
   let queue = Promise.resolve();
 
   function cookieHeader() {
@@ -310,8 +313,14 @@ export function createClient({
       }
       if (expired) {
         // The login was just accepted: not a password problem (a Manager
-        // rebooting, a maintenance page). The next cycle tries again.
+        // rebooting, a maintenance page). The next cycle tries again; the
+        // third time in a row, it is the password after all.
         loggedInAt = null;
+        emptyLogins += 1;
+        if (emptyLogins >= 3) {
+          emptyLogins = 0;
+          return refuse();
+        }
         throw new SolarwattError(`no data on ${path} right after a login`, {
           kind: 'http',
           status: response.status,
@@ -323,6 +332,7 @@ export function createClient({
           status: response.status,
         });
       }
+      emptyLogins = 0;
       return parseJson(response, path);
     }
     throw new SolarwattError('session lost', { kind: 'auth' });
@@ -372,13 +382,18 @@ export function createClient({
 
     /**
      * The public description of a Manager flex (serial number, versions);
-     * null when this firmware has none (404). Any other failure is thrown: the
+     * null when this firmware has none (404, login wall). Any other failure is thrown: the
      * serial number becomes the identity, a glitch must not replace it.
      */
     readGatewayInfo() {
       return enqueue(async () => {
         const response = await get(PATHS.gatewayInfo);
-        if (response.status === 404) {
+        // No public info on this firmware: 404, or a login wall (401/403, or
+        // a login page served with 200). A 5xx page stays an error.
+        if (
+          [401, 403, 404].includes(response.status) ||
+          (response.status === 200 && isHtml(response))
+        ) {
           return null;
         }
         if (response.status !== 200) {

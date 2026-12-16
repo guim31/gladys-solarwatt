@@ -158,3 +158,33 @@ test('EnergyManager pro path answering 500: an error, not "a Manager flex"', asy
   });
   assert.equal((await notFound.readWizard().catch((error) => error)).notPro, true);
 });
+
+test('Manager flex: logins that never give data end as a refused password', async () => {
+  const manager = createFakeManager('flex_pv');
+  const request = async (url, options) =>
+    url.endsWith('/energy-overview')
+      ? { status: 200, headers: { 'content-type': 'text/html' }, body: '<html>login</html>' }
+      : manager.request(url, options);
+  const client = createClient({ baseUrl: 'http://192.0.2.10', password: FLEX_PASSWORD, request });
+  const kinds = [];
+  for (let i = 0; i < 4; i += 1) {
+    kinds.push((await client.readOverview().catch((error) => error)).kind);
+  }
+  assert.deepEqual(kinds, ['http', 'http', 'auth', 'auth']);
+  assert.equal(manager.count(PATHS.login), 6, 'no login during the back-off');
+});
+
+test('Manager flex: a gateway info behind a login wall is "none", a 503 an error', async () => {
+  const answer =
+    (status, body = '') =>
+    async () => ({
+      status,
+      headers: { 'content-type': 'text/html' },
+      body,
+    });
+  const read = (request) =>
+    createClient({ baseUrl: 'http://192.0.2.10', request }).readGatewayInfo();
+  assert.equal(await read(answer(401)), null);
+  assert.equal(await read(answer(200, '<html>login</html>')), null);
+  await assert.rejects(read(answer(503)), { kind: 'http' });
+});
